@@ -1,0 +1,330 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-slack_lesser_than 100.0000
+	-max_paths 10
+	-sort_by slack
+Design : des_arb_soc_top
+Version: O-2018.06-SP1
+Date   : Wed Dec  2 11:05:26 2026
+****************************************
+
+Warning: There is 1 invalid end point for constrained paths. (UITE-416)
+
+  Startpoint: g_rst_sync.u_rst_sync_core/sync_reg[0]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: g_rst_sync.u_rst_sync_core/sync_reg[1]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  g_rst_sync.u_rst_sync_core/sync_reg[0]/CK (DFFR_X1)   0.0000     0.0000 r
+  g_rst_sync.u_rst_sync_core/sync_reg[0]/Q (DFFR_X1)    0.0976     0.0976 f
+  g_rst_sync.u_rst_sync_core/sync_reg[1]/D (DFFR_X2)    0.0085     0.1061 f
+  data arrival time                                                0.1061
+
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  g_rst_sync.u_rst_sync_core/sync_reg[1]/CK (DFFR_X2)              0.0500 r
+  library hold time                                     0.0108     0.0608
+  data required time                                               0.0608
+  ------------------------------------------------------------------------------
+  data required time                                               0.0608
+  data arrival time                                               -0.1061
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0453
+
+
+  Startpoint: u_arb/ch1_beats_out_o_reg[12]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_arb/ch1_beats_out_o_reg[12]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_arb/ch1_beats_out_o_reg[12]/CK (DFFR_X1)            0.0000     0.0000 r
+  u_arb/ch1_beats_out_o_reg[12]/QN (DFFR_X1)            0.0779     0.0779 f
+  U3567/ZN (AOI22_X1)                                   0.0324     0.1103 r
+  u_arb/ch1_beats_out_o_reg[12]/D (DFFR_X1)             0.0090     0.1193 r
+  data arrival time                                                0.1193
+
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_arb/ch1_beats_out_o_reg[12]/CK (DFFR_X1)                       0.0500 r
+  library hold time                                     0.0230     0.0730
+  data required time                                               0.0730
+  ------------------------------------------------------------------------------
+  data required time                                               0.0730
+  data arrival time                                               -0.1193
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0463
+
+
+  Startpoint: u_arb/ch1_packets_out_o_reg[28]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_arb/ch1_packets_out_o_reg[28]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_arb/ch1_packets_out_o_reg[28]/CK (DFFR_X1)          0.0000     0.0000 r
+  u_arb/ch1_packets_out_o_reg[28]/QN (DFFR_X1)          0.0778     0.0778 f
+  U3446/ZN (OAI22_X1)                                   0.0371     0.1149 r
+  u_arb/ch1_packets_out_o_reg[28]/D (DFFR_X1)           0.0090     0.1239 r
+  data arrival time                                                0.1239
+
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_arb/ch1_packets_out_o_reg[28]/CK (DFFR_X1)                     0.0500 r
+  library hold time                                     0.0253     0.0753
+  data required time                                               0.0753
+  ------------------------------------------------------------------------------
+  data required time                                               0.0753
+  data arrival time                                               -0.1239
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0485
+
+
+  Startpoint: u_arb/ch1_beats_in_o_reg[26]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_arb/ch1_beats_in_o_reg[26]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_arb/ch1_beats_in_o_reg[26]/CK (DFFR_X1)             0.0000     0.0000 r
+  u_arb/ch1_beats_in_o_reg[26]/QN (DFFR_X1)             0.0778     0.0778 f
+  U3707/ZN (OAI22_X1)                                   0.0371     0.1149 r
+  u_arb/ch1_beats_in_o_reg[26]/D (DFFR_X1)              0.0090     0.1239 r
+  data arrival time                                                0.1239
+
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_arb/ch1_beats_in_o_reg[26]/CK (DFFR_X1)                        0.0500 r
+  library hold time                                     0.0249     0.0749
+  data required time                                               0.0749
+  ------------------------------------------------------------------------------
+  data required time                                               0.0749
+  data arrival time                                               -0.1239
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0490
+
+
+  Startpoint: u_arb/ch0_packets_in_o_reg[30]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_arb/ch0_packets_in_o_reg[30]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_arb/ch0_packets_in_o_reg[30]/CK (DFFR_X1)           0.0000     0.0000 r
+  u_arb/ch0_packets_in_o_reg[30]/QN (DFFR_X1)           0.0778     0.0778 f
+  U4210/ZN (OAI22_X1)                                   0.0371     0.1149 r
+  u_arb/ch0_packets_in_o_reg[30]/D (DFFR_X1)            0.0090     0.1239 r
+  data arrival time                                                0.1239
+
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_arb/ch0_packets_in_o_reg[30]/CK (DFFR_X1)                      0.0500 r
+  library hold time                                     0.0247     0.0747
+  data required time                                               0.0747
+  ------------------------------------------------------------------------------
+  data required time                                               0.0747
+  data arrival time                                               -0.1239
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0491
+
+
+  Startpoint: u_arb/ch0_beats_out_o_reg[30]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_arb/ch0_beats_out_o_reg[30]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_arb/ch0_beats_out_o_reg[30]/CK (DFFR_X1)            0.0000     0.0000 r
+  u_arb/ch0_beats_out_o_reg[30]/QN (DFFR_X1)            0.0778     0.0778 f
+  U4101/ZN (OAI22_X1)                                   0.0371     0.1149 r
+  u_arb/ch0_beats_out_o_reg[30]/D (DFFR_X1)             0.0090     0.1239 r
+  data arrival time                                                0.1239
+
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_arb/ch0_beats_out_o_reg[30]/CK (DFFR_X1)                       0.0500 r
+  library hold time                                     0.0247     0.0747
+  data required time                                               0.0747
+  ------------------------------------------------------------------------------
+  data required time                                               0.0747
+  data arrival time                                               -0.1239
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0491
+
+
+  Startpoint: u_arb/ch0_packets_out_o_reg[27]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_arb/ch0_packets_out_o_reg[27]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_arb/ch0_packets_out_o_reg[27]/CK (DFFR_X1)          0.0000     0.0000 r
+  u_arb/ch0_packets_out_o_reg[27]/QN (DFFR_X1)          0.0778     0.0778 f
+  U3999/ZN (OAI22_X1)                                   0.0371     0.1149 r
+  u_arb/ch0_packets_out_o_reg[27]/D (DFFR_X1)           0.0090     0.1239 r
+  data arrival time                                                0.1239
+
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_arb/ch0_packets_out_o_reg[27]/CK (DFFR_X1)                     0.0500 r
+  library hold time                                     0.0243     0.0743
+  data required time                                               0.0743
+  ------------------------------------------------------------------------------
+  data required time                                               0.0743
+  data arrival time                                               -0.1239
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0496
+
+
+  Startpoint: u_des/u_axis/u_des/u_key_ram_gen/keys_ready_o_reg
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_des/u_axis/u_des/u_key_ram_gen/keys_ready_o_reg
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_des/u_axis/u_des/u_key_ram_gen/keys_ready_o_reg/CK (DFFR_X1)
+                                                        0.0000     0.0000 r
+  u_des/u_axis/u_des/u_key_ram_gen/keys_ready_o_reg/QN (DFFR_X1)
+                                                        0.0797     0.0797 r
+  u_des/u_axis/u_des/U329/ZN (OAI22_X1)                 0.0247     0.1043 f
+  u_des/u_axis/u_des/u_key_ram_gen/keys_ready_o_reg/D (DFFR_X1)
+                                                        0.0085     0.1128 f
+  data arrival time                                                0.1128
+
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_des/u_axis/u_des/u_key_ram_gen/keys_ready_o_reg/CK (DFFR_X1)   0.0500 r
+  library hold time                                     0.0118     0.0618
+  data required time                                               0.0618
+  ------------------------------------------------------------------------------
+  data required time                                               0.0618
+  data arrival time                                               -0.1128
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0511
+
+
+  Startpoint: u_des/u_axis/u_des/u_key_ram_gen/state_reg[1]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_des/u_axis/u_des/u_key_ram_gen/state_reg[1]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_des/u_axis/u_des/u_key_ram_gen/state_reg[1]/CK (DFFR_X1)
+                                                        0.0000     0.0000 r
+  u_des/u_axis/u_des/u_key_ram_gen/state_reg[1]/QN (DFFR_X1)
+                                                        0.0796     0.0796 r
+  u_des/u_axis/u_des/U323/ZN (OAI33_X1)                 0.0250     0.1046 f
+  u_des/u_axis/u_des/u_key_ram_gen/state_reg[1]/D (DFFR_X1)
+                                                        0.0085     0.1131 f
+  data arrival time                                                0.1131
+
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_des/u_axis/u_des/u_key_ram_gen/state_reg[1]/CK (DFFR_X1)       0.0500 r
+  library hold time                                     0.0118     0.0618
+  data required time                                               0.0618
+  ------------------------------------------------------------------------------
+  data required time                                               0.0618
+  data arrival time                                               -0.1131
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0513
+
+
+  Startpoint: u_arb/ch1_beats_out_o_reg[31]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_arb/ch1_beats_out_o_reg[31]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_arb/ch1_beats_out_o_reg[31]/CK (DFFR_X1)            0.0000     0.0000 r
+  u_arb/ch1_beats_out_o_reg[31]/QN (DFFR_X1)            0.0777     0.0777 f
+  U3517/ZN (AOI21_X1)                                   0.0367     0.1145 r
+  u_arb/ch1_beats_out_o_reg[31]/D (DFFR_X1)             0.0090     0.1234 r
+  data arrival time                                                0.1234
+
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_arb/ch1_beats_out_o_reg[31]/CK (DFFR_X1)                       0.0500 r
+  library hold time                                     0.0219     0.0719
+  data required time                                               0.0719
+  ------------------------------------------------------------------------------
+  data required time                                               0.0719
+  data arrival time                                               -0.1234
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0515
+
+
+1

@@ -1,0 +1,24 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'des_arb_cdc_top' contains 3 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+Warning: There are 3 switching activity information conflicts. (PWR-19)
+ 
+****************************************
+Report : saif
+        -hierarchy
+Design : des_arb_cdc_top
+Version: O-2018.06-SP1
+Date   : Wed Dec  2 11:11:13 2026
+****************************************
+
+  
+
+--------------------------------------------------------------------------------
+              User              Default           Propagated
+Object type   Annotated (%)     Activity (%)      Activity (%)       Total
+--------------------------------------------------------------------------------
+  
+ Nets         4526(12.05%)      0(0.00%)          0(0.00%)           37570
+ Ports        360(100.00%)      0(0.00%)          0(0.00%)           360
+ Pins         25261(18.49%)     0(0.00%)          0(0.00%)           136598
+--------------------------------------------------------------------------------
+1

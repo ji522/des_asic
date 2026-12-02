@@ -1,0 +1,73 @@
+**************************************************
+Report         : unread_endpoints
+                 -all 
+
+Reference      : r:/WORK/des_arb_soc_top
+Implementation : i:/WORK/des_arb_soc_top
+Version        : O-2018.06-SP1
+Date           : Wed Dec  2 11:06:30 2026
+**************************************************
+
+Following 59 blocking objects identified in the fanout:
+
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_axis/u_des/pipe_stages[15].u_round/enc_o  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/s_axil_araddr[0]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/s_axil_araddr[1]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/s_axil_awaddr[0]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/s_axil_awaddr[1]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[16]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[17]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[18]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[19]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[20]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[21]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[22]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[23]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[24]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[25]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[26]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[27]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[28]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[29]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[30]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_data_lat[31]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_strb_lat[2]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_arb_regs/w_strb_lat[3]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[0]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[10]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[11]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[12]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[13]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[14]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[15]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[16]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[17]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[18]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[19]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[1]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[20]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[21]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[22]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[23]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[24]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[25]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[26]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[27]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[28]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[29]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[2]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[30]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[31]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[3]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[4]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[5]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[6]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[7]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[8]  (no reader)
+    (Net )  r:/WORK/des_arb_soc_top/u_des/u_regs/b[9]  (no reader)
+    (Net )  i:/WORK/des_arb_soc_top/s_axil_araddr[0]  (no reader)
+    (Net )  i:/WORK/des_arb_soc_top/s_axil_araddr[1]  (no reader)
+    (Net )  i:/WORK/des_arb_soc_top/s_axil_awaddr[0]  (no reader)
+    (Net )  i:/WORK/des_arb_soc_top/s_axil_awaddr[1]  (no reader)
+
+

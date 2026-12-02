@@ -1,0 +1,129 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : des_arb_cdc_top
+Version: O-2018.06-SP1
+Date   : Wed Dec  2 11:08:13 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: s_axil_araddr[10]
+              (input port clocked by clk)
+  Endpoint: s_axil_arready
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  s_axil_araddr[10] (in)                 0.0013     1.0013 f
+  U2516/ZN (OR4_X1)                      0.1223     1.1236 f
+  U2517/ZN (NOR4_X1)                     0.0953     1.2189 r
+  U2520/ZN (NAND4_X1)                    0.0497     1.2686 f
+  U2521/ZN (NOR2_X1)                     0.0671     1.3357 r
+  U2839/ZN (OAI211_X1)                   0.0543     1.3900 f
+  U2848/ZN (AND2_X1)                     0.0415     1.4315 f
+  s_axil_arready (out)                   0.0021     1.4336 f
+  data arrival time                                 1.4336
+
+  clock clk (rise edge)                  4.0000     4.0000
+  clock network delay (ideal)            0.0000     4.0000
+  clock uncertainty                     -0.1000     3.9000
+  output external delay                 -1.0000     2.9000
+  data required time                                2.9000
+  -----------------------------------------------------------
+  data required time                                2.9000
+  data arrival time                                -1.4336
+  -----------------------------------------------------------
+  slack (MET)                                       1.4664
+
+
+  Startpoint: s_axil_awaddr[10]
+              (input port clocked by clk)
+  Endpoint: s_axil_awready
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  s_axil_awaddr[10] (in)                 0.0013     1.0013 f
+  U2428/ZN (OR4_X1)                      0.1223     1.1236 f
+  U2429/ZN (NOR4_X1)                     0.0953     1.2189 r
+  U2432/ZN (NAND4_X1)                    0.0497     1.2686 f
+  U2433/ZN (NOR2_X1)                     0.0638     1.3324 r
+  U2434/ZN (AND3_X1)                     0.0656     1.3980 r
+  U2958/ZN (NOR2_X1)                     0.0228     1.4209 f
+  s_axil_awready (out)                   0.0021     1.4229 f
+  data arrival time                                 1.4229
+
+  clock clk (rise edge)                  4.0000     4.0000
+  clock network delay (ideal)            0.0000     4.0000
+  clock uncertainty                     -0.1000     3.9000
+  output external delay                 -1.0000     2.9000
+  data required time                                2.9000
+  -----------------------------------------------------------
+  data required time                                2.9000
+  data arrival time                                -1.4229
+  -----------------------------------------------------------
+  slack (MET)                                       1.4771
+
+
+  Startpoint: s_axil_bready
+              (input port clocked by clk)
+  Endpoint: s_axil_wready
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   1.0000     1.0000 r
+  s_axil_bready (in)                     0.0098     1.0098 r
+  U2419/ZN (INV_X1)                      0.0314     1.0412 f
+  U2459/ZN (AOI211_X1)                   0.0772     1.1184 r
+  U2959/ZN (INV_X1)                      0.0245     1.1429 f
+  U2960/ZN (OAI211_X1)                   0.0328     1.1756 r
+  s_axil_wready (out)                    0.0021     1.1777 r
+  data arrival time                                 1.1777
+
+  clock clk (rise edge)                  4.0000     4.0000
+  clock network delay (ideal)            0.0000     4.0000
+  clock uncertainty                     -0.1000     3.9000
+  output external delay                 -1.0000     2.9000
+  data required time                                2.9000
+  -----------------------------------------------------------
+  data required time                                2.9000
+  data arrival time                                -1.1777
+  -----------------------------------------------------------
+  slack (MET)                                       1.7223
+
+
+1

@@ -1,0 +1,53 @@
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : des_arb_soc_top
+Version: O-2018.06-SP1
+Date   : Wed Dec  2 11:02:43 2026
+****************************************
+
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: <WORK_DIR>/des_frontend_run_20261108/pdk/nangate45/NangateOpenCellLibrary_typical.db)
+
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+des_arb_soc_top        5K_hvratio_1_1    NangateOpenCellLibrary
+
+
+Global Operating Voltage = 1.1  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+  Cell Internal Power  =   3.4924 mW   (99%)
+  Net Switching Power  =  39.2325 uW    (1%)
+                         ---------
+Total Dynamic Power    =   3.5316 mW  (100%)
+
+Cell Leakage Power     = 933.8870 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      0.0000            0.0000            0.0000            0.0000  (   0.00%)
+register       3.4835e+03            2.3576        3.6345e+05        3.8493e+03  (  86.20%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      8.8535           36.8734        5.7043e+05          616.1636  (  13.80%)
+--------------------------------------------------------------------------------------------------
+Total          3.4924e+03 uW        39.2310 uW     9.3389e+05 nW     4.4655e+03 uW
+1

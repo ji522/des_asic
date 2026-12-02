@@ -1,0 +1,37 @@
+**************************************************
+Report         : guidance
+
+Reference      : r:/WORK/des_arb_cdc_top
+Implementation : i:/WORK/des_arb_cdc_top
+Version        : O-2018.06-SP1
+Date           : Wed Dec  2 11:09:27 2026
+**************************************************
+                                         Status
+Command                 Accepted   Rejected  Unsupported  Unprocessed  Total
+----------------------------------------------------------------------------
+architecture_netlist:          2          0          0          0          2
+boundary            :          2          0          0          0          2
+boundary_netlist    :          2          0          0          0          2
+change_names        :         26          1          0          0         27
+constant            :        173          0          0          0        173
+datapath            :          2          0          0          0          2
+environment         :          3          0          0          0          3
+instance_map        :         15          0          0          0         15
+mark                :         16          0          0          0         16
+merge               :          3          0          0          0          3
+reg_constant        :          2          0          0          0          2
+reg_merging         :          2          0          0          0          2
+replace             :          4          0          0          0          4
+ungroup             :         30          0          0          0         30
+uniquify            :          3          0          0          0          3
+ununiquify          :          1          0          0          0          1
+
+Note: If verification succeeds you can safely ignore unaccepted guidance commands.
+
+SVF files read:
+      <WORK_DIR>/asic_run/multi_clock_cdc/outputs/des_arb_cdc_top.svf
+
+SVF files produced:
+  <WORK_DIR>/des_pipeline_soc_v2/asic/multi_clock_cdc/formality_svf/
+    svf.txt
+1

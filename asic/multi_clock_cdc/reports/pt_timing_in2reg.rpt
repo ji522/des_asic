@@ -1,0 +1,579 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-slack_lesser_than 100.0000
+	-max_paths 10
+	-sort_by slack
+Design : des_arb_cdc_top
+Version: O-2018.06-SP1
+Date   : Wed Dec  2 11:08:17 2026
+****************************************
+
+Warning: There are 3 invalid end points for constrained paths. (UITE-416)
+
+  Startpoint: m_axis_tready
+               (input port clocked by clk)
+  Endpoint: u_core/u_arb/u_fifo0/count_r_reg[4]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  input external delay                                  2.0000     2.0000 f
+  m_axis_tready (in)                                    0.0034     2.0034 f
+  u_core/u_des/u_axis/u_des/U36/ZN (INV_X1)             0.0247     2.0281 r
+  u_core/u_des/u_axis/u_des/U35/ZN (NAND2_X1)           0.0349     2.0630 f
+  u_core/u_des/u_axis/u_des/U37/ZN (NOR2_X1)            0.0549     2.1179 r
+  u_core/u_des/u_axis/u_des/U38/ZN (NAND2_X1)           0.0429     2.1608 f
+  u_core/u_des/u_axis/u_des/U39/ZN (NOR2_X1)            0.0592     2.2200 r
+  u_core/u_des/u_axis/u_des/U40/ZN (NAND2_X1)           0.0477     2.2677 f
+  u_core/u_des/u_axis/u_des/U41/ZN (NOR2_X1)            0.0565     2.3243 r
+  u_core/u_des/u_axis/u_des/U42/ZN (NAND2_X1)           0.0430     2.3673 f
+  u_core/u_des/u_axis/u_des/U129/ZN (NOR2_X1)           0.0552     2.4225 r
+  u_core/u_des/u_axis/u_des/U43/ZN (NAND2_X1)           0.0464     2.4689 f
+  u_core/u_des/u_axis/u_des/U44/ZN (NOR2_X1)            0.0602     2.5291 r
+  u_core/u_des/u_axis/u_des/U45/ZN (NAND2_X1)           0.0477     2.5768 f
+  u_core/u_des/u_axis/u_des/U46/ZN (NOR2_X1)            0.0860     2.6628 r
+  u_core/u_des/u_axis/u_des/U47/ZN (NAND2_X1)           0.0532     2.7160 f
+  u_core/u_des/u_axis/u_des/U48/ZN (NOR2_X1)            0.0709     2.7869 r
+  u_core/u_des/u_axis/u_des/U49/ZN (NAND2_X1)           0.0426     2.8295 f
+  u_core/u_des/u_axis/u_des/U34/ZN (OR2_X1)             0.0646     2.8941 f
+  U2606/ZN (NAND2_X1)                                   0.0633     2.9574 r
+  U2363/ZN (NOR2_X1)                                    0.0477     3.0050 f
+  u_core/u_arb/u_fifo0/U1995/ZN (NAND2_X1)              0.0652     3.0702 r
+  u_core/u_arb/u_fifo0/U1996/ZN (INV_X1)                0.0569     3.1271 f
+  u_core/u_arb/u_fifo0/intadd_2/U4/CO (FA_X1)           0.1057     3.2328 f
+  u_core/u_arb/u_fifo0/intadd_2/U3/CO (FA_X1)           0.0906     3.3234 f
+  u_core/u_arb/u_fifo0/intadd_2/U2/CO (FA_X1)           0.0975     3.4209 f
+  u_core/u_arb/u_fifo0/U1997/ZN (INV_X1)                0.0383     3.4593 r
+  u_core/u_arb/u_fifo0/U2000/ZN (OAI33_X1)              0.0420     3.5012 f
+  u_core/u_arb/u_fifo0/U2001/Z (XOR2_X1)                0.0752     3.5764 f
+  u_core/u_arb/u_fifo0/count_r_reg[4]/D (DFFR_X1)       0.0085     3.5849 f
+  data arrival time                                                3.5849
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  u_core/u_arb/u_fifo0/count_r_reg[4]/CK (DFFR_X1)                 3.9000 r
+  library setup time                                   -0.0281     3.8719
+  data required time                                               3.8719
+  ------------------------------------------------------------------------------
+  data required time                                               3.8719
+  data arrival time                                               -3.5849
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.2870
+
+
+  Startpoint: m_axis_tready
+               (input port clocked by clk)
+  Endpoint: u_core/u_arb/u_fifo1/count_r_reg[4]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  input external delay                                  2.0000     2.0000 f
+  m_axis_tready (in)                                    0.0034     2.0034 f
+  u_core/u_des/u_axis/u_des/U36/ZN (INV_X1)             0.0247     2.0281 r
+  u_core/u_des/u_axis/u_des/U35/ZN (NAND2_X1)           0.0349     2.0630 f
+  u_core/u_des/u_axis/u_des/U37/ZN (NOR2_X1)            0.0549     2.1179 r
+  u_core/u_des/u_axis/u_des/U38/ZN (NAND2_X1)           0.0429     2.1608 f
+  u_core/u_des/u_axis/u_des/U39/ZN (NOR2_X1)            0.0592     2.2200 r
+  u_core/u_des/u_axis/u_des/U40/ZN (NAND2_X1)           0.0477     2.2677 f
+  u_core/u_des/u_axis/u_des/U41/ZN (NOR2_X1)            0.0565     2.3243 r
+  u_core/u_des/u_axis/u_des/U42/ZN (NAND2_X1)           0.0430     2.3673 f
+  u_core/u_des/u_axis/u_des/U129/ZN (NOR2_X1)           0.0552     2.4225 r
+  u_core/u_des/u_axis/u_des/U43/ZN (NAND2_X1)           0.0464     2.4689 f
+  u_core/u_des/u_axis/u_des/U44/ZN (NOR2_X1)            0.0602     2.5291 r
+  u_core/u_des/u_axis/u_des/U45/ZN (NAND2_X1)           0.0477     2.5768 f
+  u_core/u_des/u_axis/u_des/U46/ZN (NOR2_X1)            0.0860     2.6628 r
+  u_core/u_des/u_axis/u_des/U47/ZN (NAND2_X1)           0.0532     2.7160 f
+  u_core/u_des/u_axis/u_des/U48/ZN (NOR2_X1)            0.0709     2.7869 r
+  u_core/u_des/u_axis/u_des/U49/ZN (NAND2_X1)           0.0426     2.8295 f
+  u_core/u_des/u_axis/u_des/U34/ZN (OR2_X1)             0.0646     2.8941 f
+  U2606/ZN (NAND2_X1)                                   0.0633     2.9574 r
+  U2364/ZN (NOR2_X1)                                    0.0478     3.0052 f
+  u_core/u_arb/u_fifo1/U1995/ZN (NAND2_X1)              0.0575     3.0627 r
+  u_core/u_arb/u_fifo1/U1996/ZN (INV_X1)                0.0564     3.1191 f
+  u_core/u_arb/u_fifo1/intadd_0/U4/CO (FA_X1)           0.1056     3.2247 f
+  u_core/u_arb/u_fifo1/intadd_0/U3/CO (FA_X1)           0.0906     3.3153 f
+  u_core/u_arb/u_fifo1/intadd_0/U2/CO (FA_X1)           0.0975     3.4128 f
+  u_core/u_arb/u_fifo1/U1997/ZN (INV_X1)                0.0383     3.4511 r
+  u_core/u_arb/u_fifo1/U2000/ZN (OAI33_X1)              0.0420     3.4931 f
+  u_core/u_arb/u_fifo1/U2001/Z (XOR2_X1)                0.0752     3.5683 f
+  u_core/u_arb/u_fifo1/count_r_reg[4]/D (DFFR_X1)       0.0085     3.5768 f
+  data arrival time                                                3.5768
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  u_core/u_arb/u_fifo1/count_r_reg[4]/CK (DFFR_X1)                 3.9000 r
+  library setup time                                   -0.0281     3.8719
+  data required time                                               3.8719
+  ------------------------------------------------------------------------------
+  data required time                                               3.8719
+  data arrival time                                               -3.5768
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.2951
+
+
+  Startpoint: m_axis_tready
+               (input port clocked by clk)
+  Endpoint: u_core/u_arb/u_fifo0/count_r_reg[3]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  input external delay                                  2.0000     2.0000 f
+  m_axis_tready (in)                                    0.0034     2.0034 f
+  u_core/u_des/u_axis/u_des/U36/ZN (INV_X1)             0.0247     2.0281 r
+  u_core/u_des/u_axis/u_des/U35/ZN (NAND2_X1)           0.0349     2.0630 f
+  u_core/u_des/u_axis/u_des/U37/ZN (NOR2_X1)            0.0549     2.1179 r
+  u_core/u_des/u_axis/u_des/U38/ZN (NAND2_X1)           0.0429     2.1608 f
+  u_core/u_des/u_axis/u_des/U39/ZN (NOR2_X1)            0.0592     2.2200 r
+  u_core/u_des/u_axis/u_des/U40/ZN (NAND2_X1)           0.0477     2.2677 f
+  u_core/u_des/u_axis/u_des/U41/ZN (NOR2_X1)            0.0565     2.3243 r
+  u_core/u_des/u_axis/u_des/U42/ZN (NAND2_X1)           0.0430     2.3673 f
+  u_core/u_des/u_axis/u_des/U129/ZN (NOR2_X1)           0.0552     2.4225 r
+  u_core/u_des/u_axis/u_des/U43/ZN (NAND2_X1)           0.0464     2.4689 f
+  u_core/u_des/u_axis/u_des/U44/ZN (NOR2_X1)            0.0602     2.5291 r
+  u_core/u_des/u_axis/u_des/U45/ZN (NAND2_X1)           0.0477     2.5768 f
+  u_core/u_des/u_axis/u_des/U46/ZN (NOR2_X1)            0.0860     2.6628 r
+  u_core/u_des/u_axis/u_des/U47/ZN (NAND2_X1)           0.0532     2.7160 f
+  u_core/u_des/u_axis/u_des/U48/ZN (NOR2_X1)            0.0709     2.7869 r
+  u_core/u_des/u_axis/u_des/U49/ZN (NAND2_X1)           0.0426     2.8295 f
+  u_core/u_des/u_axis/u_des/U34/ZN (OR2_X1)             0.0646     2.8941 f
+  U2606/ZN (NAND2_X1)                                   0.0633     2.9574 r
+  U2363/ZN (NOR2_X1)                                    0.0477     3.0050 f
+  u_core/u_arb/u_fifo0/U1995/ZN (NAND2_X1)              0.0652     3.0702 r
+  u_core/u_arb/u_fifo0/U1996/ZN (INV_X1)                0.0569     3.1271 f
+  u_core/u_arb/u_fifo0/intadd_2/U4/CO (FA_X1)           0.1057     3.2328 f
+  u_core/u_arb/u_fifo0/intadd_2/U3/CO (FA_X1)           0.0906     3.3234 f
+  u_core/u_arb/u_fifo0/intadd_2/U2/CO (FA_X1)           0.0975     3.4209 f
+  u_core/u_arb/u_fifo0/U1997/ZN (INV_X1)                0.0383     3.4593 r
+  u_core/u_arb/u_fifo0/U1998/ZN (AOI22_X1)              0.0325     3.4917 f
+  u_core/u_arb/u_fifo0/U1999/Z (XOR2_X1)                0.0757     3.5674 f
+  u_core/u_arb/u_fifo0/count_r_reg[3]/D (DFFR_X1)       0.0085     3.5759 f
+  data arrival time                                                3.5759
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  u_core/u_arb/u_fifo0/count_r_reg[3]/CK (DFFR_X1)                 3.9000 r
+  library setup time                                   -0.0272     3.8728
+  data required time                                               3.8728
+  ------------------------------------------------------------------------------
+  data required time                                               3.8728
+  data arrival time                                               -3.5759
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.2969
+
+
+  Startpoint: m_axis_tready
+               (input port clocked by clk)
+  Endpoint: u_core/u_arb/u_fifo1/count_r_reg[3]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  input external delay                                  2.0000     2.0000 f
+  m_axis_tready (in)                                    0.0034     2.0034 f
+  u_core/u_des/u_axis/u_des/U36/ZN (INV_X1)             0.0247     2.0281 r
+  u_core/u_des/u_axis/u_des/U35/ZN (NAND2_X1)           0.0349     2.0630 f
+  u_core/u_des/u_axis/u_des/U37/ZN (NOR2_X1)            0.0549     2.1179 r
+  u_core/u_des/u_axis/u_des/U38/ZN (NAND2_X1)           0.0429     2.1608 f
+  u_core/u_des/u_axis/u_des/U39/ZN (NOR2_X1)            0.0592     2.2200 r
+  u_core/u_des/u_axis/u_des/U40/ZN (NAND2_X1)           0.0477     2.2677 f
+  u_core/u_des/u_axis/u_des/U41/ZN (NOR2_X1)            0.0565     2.3243 r
+  u_core/u_des/u_axis/u_des/U42/ZN (NAND2_X1)           0.0430     2.3673 f
+  u_core/u_des/u_axis/u_des/U129/ZN (NOR2_X1)           0.0552     2.4225 r
+  u_core/u_des/u_axis/u_des/U43/ZN (NAND2_X1)           0.0464     2.4689 f
+  u_core/u_des/u_axis/u_des/U44/ZN (NOR2_X1)            0.0602     2.5291 r
+  u_core/u_des/u_axis/u_des/U45/ZN (NAND2_X1)           0.0477     2.5768 f
+  u_core/u_des/u_axis/u_des/U46/ZN (NOR2_X1)            0.0860     2.6628 r
+  u_core/u_des/u_axis/u_des/U47/ZN (NAND2_X1)           0.0532     2.7160 f
+  u_core/u_des/u_axis/u_des/U48/ZN (NOR2_X1)            0.0709     2.7869 r
+  u_core/u_des/u_axis/u_des/U49/ZN (NAND2_X1)           0.0426     2.8295 f
+  u_core/u_des/u_axis/u_des/U34/ZN (OR2_X1)             0.0646     2.8941 f
+  U2606/ZN (NAND2_X1)                                   0.0633     2.9574 r
+  U2364/ZN (NOR2_X1)                                    0.0478     3.0052 f
+  u_core/u_arb/u_fifo1/U1995/ZN (NAND2_X1)              0.0575     3.0627 r
+  u_core/u_arb/u_fifo1/U1996/ZN (INV_X1)                0.0564     3.1191 f
+  u_core/u_arb/u_fifo1/intadd_0/U4/CO (FA_X1)           0.1056     3.2247 f
+  u_core/u_arb/u_fifo1/intadd_0/U3/CO (FA_X1)           0.0906     3.3153 f
+  u_core/u_arb/u_fifo1/intadd_0/U2/CO (FA_X1)           0.0975     3.4128 f
+  u_core/u_arb/u_fifo1/U1997/ZN (INV_X1)                0.0383     3.4511 r
+  u_core/u_arb/u_fifo1/U1998/ZN (AOI22_X1)              0.0325     3.4836 f
+  u_core/u_arb/u_fifo1/U1999/Z (XOR2_X1)                0.0757     3.5593 f
+  u_core/u_arb/u_fifo1/count_r_reg[3]/D (DFFR_X1)       0.0085     3.5678 f
+  data arrival time                                                3.5678
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  u_core/u_arb/u_fifo1/count_r_reg[3]/CK (DFFR_X1)                 3.9000 r
+  library setup time                                   -0.0272     3.8728
+  data required time                                               3.8728
+  ------------------------------------------------------------------------------
+  data required time                                               3.8728
+  data arrival time                                               -3.5678
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.3050
+
+
+  Startpoint: m_axis_tready
+               (input port clocked by clk)
+  Endpoint: u_core/u_arb/ch0_stall_o_reg[14]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  input external delay                                  2.0000     2.0000 f
+  m_axis_tready (in)                                    0.0034     2.0034 f
+  u_core/u_des/u_axis/u_des/U36/ZN (INV_X1)             0.0247     2.0281 r
+  u_core/u_des/u_axis/u_des/U35/ZN (NAND2_X1)           0.0349     2.0630 f
+  u_core/u_des/u_axis/u_des/U37/ZN (NOR2_X1)            0.0549     2.1179 r
+  u_core/u_des/u_axis/u_des/U38/ZN (NAND2_X1)           0.0429     2.1608 f
+  u_core/u_des/u_axis/u_des/U39/ZN (NOR2_X1)            0.0592     2.2200 r
+  u_core/u_des/u_axis/u_des/U40/ZN (NAND2_X1)           0.0477     2.2677 f
+  u_core/u_des/u_axis/u_des/U41/ZN (NOR2_X1)            0.0565     2.3243 r
+  u_core/u_des/u_axis/u_des/U42/ZN (NAND2_X1)           0.0430     2.3673 f
+  u_core/u_des/u_axis/u_des/U129/ZN (NOR2_X1)           0.0552     2.4225 r
+  u_core/u_des/u_axis/u_des/U43/ZN (NAND2_X1)           0.0464     2.4689 f
+  u_core/u_des/u_axis/u_des/U44/ZN (NOR2_X1)            0.0602     2.5291 r
+  u_core/u_des/u_axis/u_des/U45/ZN (NAND2_X1)           0.0477     2.5768 f
+  u_core/u_des/u_axis/u_des/U46/ZN (NOR2_X1)            0.0860     2.6628 r
+  u_core/u_des/u_axis/u_des/U47/ZN (NAND2_X1)           0.0532     2.7160 f
+  u_core/u_des/u_axis/u_des/U48/ZN (NOR2_X1)            0.0709     2.7869 r
+  u_core/u_des/u_axis/u_des/U49/ZN (NAND2_X1)           0.0426     2.8295 f
+  u_core/u_des/u_axis/u_des/U34/ZN (OR2_X1)             0.0646     2.8941 f
+  U2606/ZN (NAND2_X1)                                   0.0633     2.9574 r
+  U3264/ZN (NAND2_X1)                                   0.0455     3.0029 f
+  U3928/ZN (NOR2_X1)                                    0.0564     3.0593 r
+  U3929/ZN (OAI21_X1)                                   0.0551     3.1144 f
+  U2386/ZN (NOR2_X1)                                    0.1503     3.2647 r
+  U3930/ZN (INV_X1)                                     0.0478     3.3125 f
+  U3938/ZN (INV_X1)                                     0.1277     3.4402 r
+  U3966/ZN (OAI211_X1)                                  0.0704     3.5106 f
+  U3967/ZN (OAI21_X1)                                   0.0378     3.5484 r
+  u_core/u_arb/ch0_stall_o_reg[14]/D (DFFR_X1)          0.0090     3.5574 r
+  data arrival time                                                3.5574
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  u_core/u_arb/ch0_stall_o_reg[14]/CK (DFFR_X1)                    3.9000 r
+  library setup time                                   -0.0335     3.8665
+  data required time                                               3.8665
+  ------------------------------------------------------------------------------
+  data required time                                               3.8665
+  data arrival time                                               -3.5574
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.3091
+
+
+  Startpoint: m_axis_tready
+               (input port clocked by clk)
+  Endpoint: u_core/u_arb/ch0_stall_o_reg[26]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  input external delay                                  2.0000     2.0000 f
+  m_axis_tready (in)                                    0.0034     2.0034 f
+  u_core/u_des/u_axis/u_des/U36/ZN (INV_X1)             0.0247     2.0281 r
+  u_core/u_des/u_axis/u_des/U35/ZN (NAND2_X1)           0.0349     2.0630 f
+  u_core/u_des/u_axis/u_des/U37/ZN (NOR2_X1)            0.0549     2.1179 r
+  u_core/u_des/u_axis/u_des/U38/ZN (NAND2_X1)           0.0429     2.1608 f
+  u_core/u_des/u_axis/u_des/U39/ZN (NOR2_X1)            0.0592     2.2200 r
+  u_core/u_des/u_axis/u_des/U40/ZN (NAND2_X1)           0.0477     2.2677 f
+  u_core/u_des/u_axis/u_des/U41/ZN (NOR2_X1)            0.0565     2.3243 r
+  u_core/u_des/u_axis/u_des/U42/ZN (NAND2_X1)           0.0430     2.3673 f
+  u_core/u_des/u_axis/u_des/U129/ZN (NOR2_X1)           0.0552     2.4225 r
+  u_core/u_des/u_axis/u_des/U43/ZN (NAND2_X1)           0.0464     2.4689 f
+  u_core/u_des/u_axis/u_des/U44/ZN (NOR2_X1)            0.0602     2.5291 r
+  u_core/u_des/u_axis/u_des/U45/ZN (NAND2_X1)           0.0477     2.5768 f
+  u_core/u_des/u_axis/u_des/U46/ZN (NOR2_X1)            0.0860     2.6628 r
+  u_core/u_des/u_axis/u_des/U47/ZN (NAND2_X1)           0.0532     2.7160 f
+  u_core/u_des/u_axis/u_des/U48/ZN (NOR2_X1)            0.0709     2.7869 r
+  u_core/u_des/u_axis/u_des/U49/ZN (NAND2_X1)           0.0426     2.8295 f
+  u_core/u_des/u_axis/u_des/U34/ZN (OR2_X1)             0.0646     2.8941 f
+  U2606/ZN (NAND2_X1)                                   0.0633     2.9574 r
+  U3264/ZN (NAND2_X1)                                   0.0455     3.0029 f
+  U3928/ZN (NOR2_X1)                                    0.0564     3.0593 r
+  U3929/ZN (OAI21_X1)                                   0.0551     3.1144 f
+  U2386/ZN (NOR2_X1)                                    0.1503     3.2647 r
+  U3930/ZN (INV_X1)                                     0.0478     3.3125 f
+  U3938/ZN (INV_X1)                                     0.1277     3.4402 r
+  U3996/ZN (OAI211_X1)                                  0.0704     3.5106 f
+  U3997/ZN (OAI21_X1)                                   0.0378     3.5484 r
+  u_core/u_arb/ch0_stall_o_reg[26]/D (DFFR_X1)          0.0090     3.5574 r
+  data arrival time                                                3.5574
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  u_core/u_arb/ch0_stall_o_reg[26]/CK (DFFR_X1)                    3.9000 r
+  library setup time                                   -0.0335     3.8665
+  data required time                                               3.8665
+  ------------------------------------------------------------------------------
+  data required time                                               3.8665
+  data arrival time                                               -3.5574
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.3091
+
+
+  Startpoint: m_axis_tready
+               (input port clocked by clk)
+  Endpoint: u_core/u_arb/ch0_stall_o_reg[28]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  input external delay                                  2.0000     2.0000 f
+  m_axis_tready (in)                                    0.0034     2.0034 f
+  u_core/u_des/u_axis/u_des/U36/ZN (INV_X1)             0.0247     2.0281 r
+  u_core/u_des/u_axis/u_des/U35/ZN (NAND2_X1)           0.0349     2.0630 f
+  u_core/u_des/u_axis/u_des/U37/ZN (NOR2_X1)            0.0549     2.1179 r
+  u_core/u_des/u_axis/u_des/U38/ZN (NAND2_X1)           0.0429     2.1608 f
+  u_core/u_des/u_axis/u_des/U39/ZN (NOR2_X1)            0.0592     2.2200 r
+  u_core/u_des/u_axis/u_des/U40/ZN (NAND2_X1)           0.0477     2.2677 f
+  u_core/u_des/u_axis/u_des/U41/ZN (NOR2_X1)            0.0565     2.3243 r
+  u_core/u_des/u_axis/u_des/U42/ZN (NAND2_X1)           0.0430     2.3673 f
+  u_core/u_des/u_axis/u_des/U129/ZN (NOR2_X1)           0.0552     2.4225 r
+  u_core/u_des/u_axis/u_des/U43/ZN (NAND2_X1)           0.0464     2.4689 f
+  u_core/u_des/u_axis/u_des/U44/ZN (NOR2_X1)            0.0602     2.5291 r
+  u_core/u_des/u_axis/u_des/U45/ZN (NAND2_X1)           0.0477     2.5768 f
+  u_core/u_des/u_axis/u_des/U46/ZN (NOR2_X1)            0.0860     2.6628 r
+  u_core/u_des/u_axis/u_des/U47/ZN (NAND2_X1)           0.0532     2.7160 f
+  u_core/u_des/u_axis/u_des/U48/ZN (NOR2_X1)            0.0709     2.7869 r
+  u_core/u_des/u_axis/u_des/U49/ZN (NAND2_X1)           0.0426     2.8295 f
+  u_core/u_des/u_axis/u_des/U34/ZN (OR2_X1)             0.0646     2.8941 f
+  U2606/ZN (NAND2_X1)                                   0.0633     2.9574 r
+  U3264/ZN (NAND2_X1)                                   0.0455     3.0029 f
+  U3928/ZN (NOR2_X1)                                    0.0564     3.0593 r
+  U3929/ZN (OAI21_X1)                                   0.0551     3.1144 f
+  U2386/ZN (NOR2_X1)                                    0.1503     3.2647 r
+  U3930/ZN (INV_X1)                                     0.0478     3.3125 f
+  U3938/ZN (INV_X1)                                     0.1277     3.4402 r
+  U4001/ZN (OAI211_X1)                                  0.0704     3.5106 f
+  U4002/ZN (OAI21_X1)                                   0.0378     3.5484 r
+  u_core/u_arb/ch0_stall_o_reg[28]/D (DFFR_X1)          0.0090     3.5574 r
+  data arrival time                                                3.5574
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  u_core/u_arb/ch0_stall_o_reg[28]/CK (DFFR_X1)                    3.9000 r
+  library setup time                                   -0.0335     3.8665
+  data required time                                               3.8665
+  ------------------------------------------------------------------------------
+  data required time                                               3.8665
+  data arrival time                                               -3.5574
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.3091
+
+
+  Startpoint: m_axis_tready
+               (input port clocked by clk)
+  Endpoint: u_core/u_arb/ch1_stall_o_reg[14]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  input external delay                                  2.0000     2.0000 f
+  m_axis_tready (in)                                    0.0034     2.0034 f
+  u_core/u_des/u_axis/u_des/U36/ZN (INV_X1)             0.0247     2.0281 r
+  u_core/u_des/u_axis/u_des/U35/ZN (NAND2_X1)           0.0349     2.0630 f
+  u_core/u_des/u_axis/u_des/U37/ZN (NOR2_X1)            0.0549     2.1179 r
+  u_core/u_des/u_axis/u_des/U38/ZN (NAND2_X1)           0.0429     2.1608 f
+  u_core/u_des/u_axis/u_des/U39/ZN (NOR2_X1)            0.0592     2.2200 r
+  u_core/u_des/u_axis/u_des/U40/ZN (NAND2_X1)           0.0477     2.2677 f
+  u_core/u_des/u_axis/u_des/U41/ZN (NOR2_X1)            0.0565     2.3243 r
+  u_core/u_des/u_axis/u_des/U42/ZN (NAND2_X1)           0.0430     2.3673 f
+  u_core/u_des/u_axis/u_des/U129/ZN (NOR2_X1)           0.0552     2.4225 r
+  u_core/u_des/u_axis/u_des/U43/ZN (NAND2_X1)           0.0464     2.4689 f
+  u_core/u_des/u_axis/u_des/U44/ZN (NOR2_X1)            0.0602     2.5291 r
+  u_core/u_des/u_axis/u_des/U45/ZN (NAND2_X1)           0.0477     2.5768 f
+  u_core/u_des/u_axis/u_des/U46/ZN (NOR2_X1)            0.0860     2.6628 r
+  u_core/u_des/u_axis/u_des/U47/ZN (NAND2_X1)           0.0532     2.7160 f
+  u_core/u_des/u_axis/u_des/U48/ZN (NOR2_X1)            0.0709     2.7869 r
+  u_core/u_des/u_axis/u_des/U49/ZN (NAND2_X1)           0.0426     2.8295 f
+  u_core/u_des/u_axis/u_des/U34/ZN (OR2_X1)             0.0646     2.8941 f
+  U2606/ZN (NAND2_X1)                                   0.0633     2.9574 r
+  U3264/ZN (NAND2_X1)                                   0.0455     3.0029 f
+  U3265/ZN (NOR2_X1)                                    0.0564     3.0593 r
+  U3266/ZN (OAI21_X1)                                   0.0543     3.1135 f
+  U2387/ZN (NOR2_X1)                                    0.1502     3.2638 r
+  U3267/ZN (INV_X1)                                     0.0478     3.3116 f
+  U3275/ZN (INV_X1)                                     0.1277     3.4393 r
+  U3303/ZN (OAI211_X1)                                  0.0704     3.5096 f
+  U3304/ZN (OAI21_X1)                                   0.0378     3.5475 r
+  u_core/u_arb/ch1_stall_o_reg[14]/D (DFFR_X1)          0.0090     3.5564 r
+  data arrival time                                                3.5564
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  u_core/u_arb/ch1_stall_o_reg[14]/CK (DFFR_X1)                    3.9000 r
+  library setup time                                   -0.0335     3.8665
+  data required time                                               3.8665
+  ------------------------------------------------------------------------------
+  data required time                                               3.8665
+  data arrival time                                               -3.5564
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.3100
+
+
+  Startpoint: m_axis_tready
+               (input port clocked by clk)
+  Endpoint: u_core/u_arb/ch1_stall_o_reg[26]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  input external delay                                  2.0000     2.0000 f
+  m_axis_tready (in)                                    0.0034     2.0034 f
+  u_core/u_des/u_axis/u_des/U36/ZN (INV_X1)             0.0247     2.0281 r
+  u_core/u_des/u_axis/u_des/U35/ZN (NAND2_X1)           0.0349     2.0630 f
+  u_core/u_des/u_axis/u_des/U37/ZN (NOR2_X1)            0.0549     2.1179 r
+  u_core/u_des/u_axis/u_des/U38/ZN (NAND2_X1)           0.0429     2.1608 f
+  u_core/u_des/u_axis/u_des/U39/ZN (NOR2_X1)            0.0592     2.2200 r
+  u_core/u_des/u_axis/u_des/U40/ZN (NAND2_X1)           0.0477     2.2677 f
+  u_core/u_des/u_axis/u_des/U41/ZN (NOR2_X1)            0.0565     2.3243 r
+  u_core/u_des/u_axis/u_des/U42/ZN (NAND2_X1)           0.0430     2.3673 f
+  u_core/u_des/u_axis/u_des/U129/ZN (NOR2_X1)           0.0552     2.4225 r
+  u_core/u_des/u_axis/u_des/U43/ZN (NAND2_X1)           0.0464     2.4689 f
+  u_core/u_des/u_axis/u_des/U44/ZN (NOR2_X1)            0.0602     2.5291 r
+  u_core/u_des/u_axis/u_des/U45/ZN (NAND2_X1)           0.0477     2.5768 f
+  u_core/u_des/u_axis/u_des/U46/ZN (NOR2_X1)            0.0860     2.6628 r
+  u_core/u_des/u_axis/u_des/U47/ZN (NAND2_X1)           0.0532     2.7160 f
+  u_core/u_des/u_axis/u_des/U48/ZN (NOR2_X1)            0.0709     2.7869 r
+  u_core/u_des/u_axis/u_des/U49/ZN (NAND2_X1)           0.0426     2.8295 f
+  u_core/u_des/u_axis/u_des/U34/ZN (OR2_X1)             0.0646     2.8941 f
+  U2606/ZN (NAND2_X1)                                   0.0633     2.9574 r
+  U3264/ZN (NAND2_X1)                                   0.0455     3.0029 f
+  U3265/ZN (NOR2_X1)                                    0.0564     3.0593 r
+  U3266/ZN (OAI21_X1)                                   0.0543     3.1135 f
+  U2387/ZN (NOR2_X1)                                    0.1502     3.2638 r
+  U3267/ZN (INV_X1)                                     0.0478     3.3116 f
+  U3275/ZN (INV_X1)                                     0.1277     3.4393 r
+  U3333/ZN (OAI211_X1)                                  0.0704     3.5096 f
+  U3334/ZN (OAI21_X1)                                   0.0378     3.5475 r
+  u_core/u_arb/ch1_stall_o_reg[26]/D (DFFR_X1)          0.0090     3.5564 r
+  data arrival time                                                3.5564
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  u_core/u_arb/ch1_stall_o_reg[26]/CK (DFFR_X1)                    3.9000 r
+  library setup time                                   -0.0335     3.8665
+  data required time                                               3.8665
+  ------------------------------------------------------------------------------
+  data required time                                               3.8665
+  data arrival time                                               -3.5564
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.3100
+
+
+  Startpoint: m_axis_tready
+               (input port clocked by clk)
+  Endpoint: u_core/u_arb/ch1_stall_o_reg[28]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  input external delay                                  2.0000     2.0000 f
+  m_axis_tready (in)                                    0.0034     2.0034 f
+  u_core/u_des/u_axis/u_des/U36/ZN (INV_X1)             0.0247     2.0281 r
+  u_core/u_des/u_axis/u_des/U35/ZN (NAND2_X1)           0.0349     2.0630 f
+  u_core/u_des/u_axis/u_des/U37/ZN (NOR2_X1)            0.0549     2.1179 r
+  u_core/u_des/u_axis/u_des/U38/ZN (NAND2_X1)           0.0429     2.1608 f
+  u_core/u_des/u_axis/u_des/U39/ZN (NOR2_X1)            0.0592     2.2200 r
+  u_core/u_des/u_axis/u_des/U40/ZN (NAND2_X1)           0.0477     2.2677 f
+  u_core/u_des/u_axis/u_des/U41/ZN (NOR2_X1)            0.0565     2.3243 r
+  u_core/u_des/u_axis/u_des/U42/ZN (NAND2_X1)           0.0430     2.3673 f
+  u_core/u_des/u_axis/u_des/U129/ZN (NOR2_X1)           0.0552     2.4225 r
+  u_core/u_des/u_axis/u_des/U43/ZN (NAND2_X1)           0.0464     2.4689 f
+  u_core/u_des/u_axis/u_des/U44/ZN (NOR2_X1)            0.0602     2.5291 r
+  u_core/u_des/u_axis/u_des/U45/ZN (NAND2_X1)           0.0477     2.5768 f
+  u_core/u_des/u_axis/u_des/U46/ZN (NOR2_X1)            0.0860     2.6628 r
+  u_core/u_des/u_axis/u_des/U47/ZN (NAND2_X1)           0.0532     2.7160 f
+  u_core/u_des/u_axis/u_des/U48/ZN (NOR2_X1)            0.0709     2.7869 r
+  u_core/u_des/u_axis/u_des/U49/ZN (NAND2_X1)           0.0426     2.8295 f
+  u_core/u_des/u_axis/u_des/U34/ZN (OR2_X1)             0.0646     2.8941 f
+  U2606/ZN (NAND2_X1)                                   0.0633     2.9574 r
+  U3264/ZN (NAND2_X1)                                   0.0455     3.0029 f
+  U3265/ZN (NOR2_X1)                                    0.0564     3.0593 r
+  U3266/ZN (OAI21_X1)                                   0.0543     3.1135 f
+  U2387/ZN (NOR2_X1)                                    0.1502     3.2638 r
+  U3267/ZN (INV_X1)                                     0.0478     3.3116 f
+  U3275/ZN (INV_X1)                                     0.1277     3.4393 r
+  U3338/ZN (OAI211_X1)                                  0.0704     3.5096 f
+  U3339/ZN (OAI21_X1)                                   0.0378     3.5475 r
+  u_core/u_arb/ch1_stall_o_reg[28]/D (DFFR_X1)          0.0090     3.5564 r
+  data arrival time                                                3.5564
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  u_core/u_arb/ch1_stall_o_reg[28]/CK (DFFR_X1)                    3.9000 r
+  library setup time                                   -0.0335     3.8665
+  data required time                                               3.8665
+  ------------------------------------------------------------------------------
+  data required time                                               3.8665
+  data arrival time                                               -3.5564
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.3100
+
+
+1

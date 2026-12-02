@@ -1,0 +1,117 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-slack_lesser_than 100.0000
+	-max_paths 10
+	-sort_by slack
+Design : des_arb_soc_top
+Version: O-2018.06-SP1
+Date   : Wed Dec  2 11:05:26 2026
+****************************************
+
+
+  Startpoint: s_axil_araddr[10]
+               (input port clocked by clk)
+  Endpoint: s_axil_arready
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  s_axil_araddr[10] (in)                 0.0013     1.0013 f
+  U2481/ZN (OR4_X1)                      0.1223     1.1236 f
+  U2482/ZN (NOR4_X1)                     0.0953     1.2189 r
+  U2485/ZN (NAND4_X1)                    0.0497     1.2686 f
+  U2486/ZN (NOR2_X1)                     0.0671     1.3357 r
+  U2970/ZN (OAI211_X1)                   0.0543     1.3900 f
+  U2979/ZN (AND2_X1)                     0.0415     1.4315 f
+  s_axil_arready (out)                   0.0021     1.4336 f
+  data arrival time                                 1.4336
+
+  clock clk (rise edge)                  4.0000     4.0000
+  clock network delay (ideal)            0.0000     4.0000
+  clock reconvergence pessimism          0.0000     4.0000
+  clock uncertainty                     -0.1000     3.9000
+  output external delay                 -1.0000     2.9000
+  data required time                                2.9000
+  ---------------------------------------------------------------
+  data required time                                2.9000
+  data arrival time                                -1.4336
+  ---------------------------------------------------------------
+  slack (MET)                                       1.4664
+
+
+  Startpoint: s_axil_awaddr[10]
+               (input port clocked by clk)
+  Endpoint: s_axil_awready
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  s_axil_awaddr[10] (in)                 0.0013     1.0013 f
+  U2389/ZN (OR4_X1)                      0.1223     1.1236 f
+  U2390/ZN (NOR4_X1)                     0.0953     1.2189 r
+  U2393/ZN (NAND4_X1)                    0.0497     1.2686 f
+  U2394/ZN (NOR2_X1)                     0.0561     1.3248 r
+  U2402/ZN (NAND3_X1)                    0.0407     1.3654 f
+  U3090/ZN (AND2_X1)                     0.0401     1.4055 f
+  s_axil_awready (out)                   0.0021     1.4075 f
+  data arrival time                                 1.4075
+
+  clock clk (rise edge)                  4.0000     4.0000
+  clock network delay (ideal)            0.0000     4.0000
+  clock reconvergence pessimism          0.0000     4.0000
+  clock uncertainty                     -0.1000     3.9000
+  output external delay                 -1.0000     2.9000
+  data required time                                2.9000
+  ---------------------------------------------------------------
+  data required time                                2.9000
+  data arrival time                                -1.4075
+  ---------------------------------------------------------------
+  slack (MET)                                       1.4925
+
+
+  Startpoint: s_axil_bready
+               (input port clocked by clk)
+  Endpoint: s_axil_wready
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  s_axil_bready (in)                     0.0084     1.0084 f
+  U2396/ZN (INV_X1)                      0.0346     1.0430 r
+  U2408/ZN (AOI211_X1)                   0.0328     1.0758 f
+  U2544/ZN (AOI211_X1)                   0.0879     1.1636 r
+  U2545/ZN (INV_X1)                      0.0175     1.1811 f
+  s_axil_wready (out)                    0.0021     1.1831 f
+  data arrival time                                 1.1831
+
+  clock clk (rise edge)                  4.0000     4.0000
+  clock network delay (ideal)            0.0000     4.0000
+  clock reconvergence pessimism          0.0000     4.0000
+  clock uncertainty                     -0.1000     3.9000
+  output external delay                 -1.0000     2.9000
+  data required time                                2.9000
+  ---------------------------------------------------------------
+  data required time                                2.9000
+  data arrival time                                -1.1831
+  ---------------------------------------------------------------
+  slack (MET)                                       1.7169
+
+
+1

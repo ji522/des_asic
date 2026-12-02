@@ -1,0 +1,23 @@
+Information: Updating design information... (UID-85)
+Warning: There are 3 switching activity information conflicts. (PWR-19)
+ 
+****************************************
+Report : saif
+        -hierarchy
+Design : des_arb_cdc_top
+Version: O-2018.06-SP1
+Date   : Wed Dec  2 11:12:31 2026
+****************************************
+
+  
+
+--------------------------------------------------------------------------------
+              User              Default           Propagated
+Object type   Annotated (%)     Activity (%)      Activity (%)       Total
+--------------------------------------------------------------------------------
+  
+ Nets         4107(16.50%)      6(0.02%)          0(0.00%)           24887
+ Ports        360(100.00%)      0(0.00%)          0(0.00%)           360
+ Pins         18828(19.75%)     110(0.12%)        0(0.00%)           95325
+--------------------------------------------------------------------------------
+1

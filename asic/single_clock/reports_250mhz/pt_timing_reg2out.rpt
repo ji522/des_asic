@@ -1,0 +1,332 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-slack_lesser_than 100.0000
+	-max_paths 10
+	-sort_by slack
+Design : des_arb_soc_top
+Version: O-2018.06-SP1
+Date   : Wed Dec  2 11:05:26 2026
+****************************************
+
+
+  Startpoint: u_des/u_axis/last_rd_ptr_reg[3]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tlast
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_des/u_axis/last_rd_ptr_reg[3]/CK (DFFR_X1)          0.0000     0.0000 r
+  u_des/u_axis/last_rd_ptr_reg[3]/Q (DFFR_X1)           0.1050     0.1050 f
+  U2633/ZN (NOR2_X1)                                    0.1181     0.2230 r
+  U2635/ZN (AOI22_X1)                                   0.0453     0.2684 f
+  U2636/ZN (OAI211_X1)                                  0.0458     0.3142 r
+  U2643/ZN (OAI221_X1)                                  0.0470     0.3612 f
+  U2651/ZN (OAI221_X1)                                  0.0635     0.4247 r
+  U2665/ZN (AND3_X1)                                    0.0523     0.4770 r
+  m_axis_tlast (out)                                    0.0021     0.4791 r
+  data arrival time                                                0.4791
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  ------------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.4791
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.4209
+
+
+  Startpoint: u_arb/u_fifo0/count_r_reg[3]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: s0_axis_tready
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_arb/u_fifo0/count_r_reg[3]/CK (DFFR_X1)             0.0000     0.0000 r
+  u_arb/u_fifo0/count_r_reg[3]/QN (DFFR_X1)             0.1038     0.1038 r
+  u_arb/u_fifo0/U45/ZN (NAND4_X1)                       0.0594     0.1632 f
+  u_arb/u_fifo0/U57/ZN (NOR2_X1)                        0.0677     0.2309 r
+  U2546/ZN (INV_X1)                                     0.0314     0.2622 f
+  U2342/ZN (OAI21_X1)                                   0.0400     0.3023 r
+  U2547/ZN (INV_X1)                                     0.0255     0.3277 f
+  s0_axis_tready (out)                                  0.0026     0.3303 f
+  data arrival time                                                0.3303
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  ------------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.3303
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.5697
+
+
+  Startpoint: u_arb/u_fifo1/count_r_reg[3]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: s1_axis_tready
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_arb/u_fifo1/count_r_reg[3]/CK (DFFR_X1)             0.0000     0.0000 r
+  u_arb/u_fifo1/count_r_reg[3]/QN (DFFR_X1)             0.1038     0.1038 r
+  u_arb/u_fifo1/U49/ZN (NAND4_X1)                       0.0594     0.1632 f
+  u_arb/u_fifo1/U51/ZN (NOR2_X1)                        0.0785     0.2416 r
+  U2377/ZN (AOI21_X1)                                   0.0421     0.2837 f
+  s1_axis_tready (out)                                  0.0031     0.2868 f
+  data arrival time                                                0.2868
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  ------------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.2868
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.6132
+
+
+  Startpoint: u_des/u_axis/u_des/pipe_stages[15].u_round/valid_o_reg
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tvalid
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_des/u_axis/u_des/pipe_stages[15].u_round/valid_o_reg/CK (DFFR_X1)
+                                                        0.0000     0.0000 r
+  u_des/u_axis/u_des/pipe_stages[15].u_round/valid_o_reg/Q (DFFR_X1)
+                                                        0.1198     0.1198 r
+  m_axis_tvalid (out)                                   0.0031     0.1229 r
+  data arrival time                                                0.1229
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  ------------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1229
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.7771
+
+
+  Startpoint: u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[24]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tdata[63]
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[24]/CK (DFFR_X1)
+                                                        0.0000     0.0000 r
+  u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[24]/Q (DFFR_X1)
+                                                        0.1091     0.1091 r
+  m_axis_tdata[63] (out)                                0.0021     0.1111 r
+  data arrival time                                                0.1111
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  ------------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1111
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.7889
+
+
+  Startpoint: u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[24]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tdata[62]
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[24]/CK (DFFR_X1)
+                                                        0.0000     0.0000 r
+  u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[24]/Q (DFFR_X1)
+                                                        0.1091     0.1091 r
+  m_axis_tdata[62] (out)                                0.0021     0.1111 r
+  data arrival time                                                0.1111
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  ------------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1111
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.7889
+
+
+  Startpoint: u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[16]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tdata[61]
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[16]/CK (DFFR_X1)
+                                                        0.0000     0.0000 r
+  u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[16]/Q (DFFR_X1)
+                                                        0.1091     0.1091 r
+  m_axis_tdata[61] (out)                                0.0021     0.1111 r
+  data arrival time                                                0.1111
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  ------------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1111
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.7889
+
+
+  Startpoint: u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[16]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tdata[60]
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[16]/CK (DFFR_X1)
+                                                        0.0000     0.0000 r
+  u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[16]/Q (DFFR_X1)
+                                                        0.1091     0.1091 r
+  m_axis_tdata[60] (out)                                0.0021     0.1111 r
+  data arrival time                                                0.1111
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  ------------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1111
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.7889
+
+
+  Startpoint: u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[8]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tdata[59]
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[8]/CK (DFFR_X1)
+                                                        0.0000     0.0000 r
+  u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[8]/Q (DFFR_X1)
+                                                        0.1091     0.1091 r
+  m_axis_tdata[59] (out)                                0.0021     0.1111 r
+  data arrival time                                                0.1111
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  ------------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1111
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.7889
+
+
+  Startpoint: u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[8]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tdata[58]
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[8]/CK (DFFR_X1)
+                                                        0.0000     0.0000 r
+  u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[8]/Q (DFFR_X1)
+                                                        0.1091     0.1091 r
+  m_axis_tdata[58] (out)                                0.0021     0.1111 r
+  data arrival time                                                0.1111
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock reconvergence pessimism                         0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  ------------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1111
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.7889
+
+
+1

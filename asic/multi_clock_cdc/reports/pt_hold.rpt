@@ -1,0 +1,315 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-slack_lesser_than 100.0000
+	-max_paths 10
+	-sort_by slack
+Design : des_arb_cdc_top
+Version: O-2018.06-SP1
+Date   : Wed Dec  2 11:08:17 2026
+****************************************
+
+Warning: There are 3 invalid end points for constrained paths. (UITE-416)
+
+  Startpoint: u_rs0/sync_reg[0]
+               (rising edge-triggered flip-flop clocked by wclk0)
+  Endpoint: u_rs0/sync_reg[1]
+               (rising edge-triggered flip-flop clocked by wclk0)
+  Path Group: wclk0
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock wclk0 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_rs0/sync_reg[0]/CK (DFFR_X1)                        0.0000     0.0000 r
+  u_rs0/sync_reg[0]/Q (DFFR_X1)                         0.0976     0.0976 f
+  u_rs0/sync_reg[1]/D (DFFR_X1)                         0.0085     0.1061 f
+  data arrival time                                                0.1061
+
+  clock wclk0 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_rs0/sync_reg[1]/CK (DFFR_X1)                                   0.0500 r
+  library hold time                                     0.0118     0.0618
+  data required time                                               0.0618
+  ------------------------------------------------------------------------------
+  data required time                                               0.0618
+  data arrival time                                               -0.1061
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0443
+
+
+  Startpoint: u_rs1/sync_reg[0]
+               (rising edge-triggered flip-flop clocked by wclk1)
+  Endpoint: u_rs1/sync_reg[1]
+               (rising edge-triggered flip-flop clocked by wclk1)
+  Path Group: wclk1
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock wclk1 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_rs1/sync_reg[0]/CK (DFFR_X1)                        0.0000     0.0000 r
+  u_rs1/sync_reg[0]/Q (DFFR_X1)                         0.0976     0.0976 f
+  u_rs1/sync_reg[1]/D (DFFR_X1)                         0.0085     0.1061 f
+  data arrival time                                                0.1061
+
+  clock wclk1 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_rs1/sync_reg[1]/CK (DFFR_X1)                                   0.0500 r
+  library hold time                                     0.0118     0.0618
+  data required time                                               0.0618
+  ------------------------------------------------------------------------------
+  data required time                                               0.0618
+  data arrival time                                               -0.1061
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0443
+
+
+  Startpoint: u_af1/u_fifo/rgray_sync1_reg[0]
+               (rising edge-triggered flip-flop clocked by wclk1)
+  Endpoint: u_af1/u_fifo/rgray_sync2_reg[0]
+               (rising edge-triggered flip-flop clocked by wclk1)
+  Path Group: wclk1
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock wclk1 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_af1/u_fifo/rgray_sync1_reg[0]/CK (DFFR_X1)          0.0000     0.0000 r
+  u_af1/u_fifo/rgray_sync1_reg[0]/Q (DFFR_X1)           0.0976     0.0976 f
+  u_af1/u_fifo/rgray_sync2_reg[0]/D (DFFR_X1)           0.0085     0.1061 f
+  data arrival time                                                0.1061
+
+  clock wclk1 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_af1/u_fifo/rgray_sync2_reg[0]/CK (DFFR_X1)                     0.0500 r
+  library hold time                                     0.0118     0.0618
+  data required time                                               0.0618
+  ------------------------------------------------------------------------------
+  data required time                                               0.0618
+  data arrival time                                               -0.1061
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0443
+
+
+  Startpoint: u_af1/u_fifo/rgray_sync1_reg[1]
+               (rising edge-triggered flip-flop clocked by wclk1)
+  Endpoint: u_af1/u_fifo/rgray_sync2_reg[1]
+               (rising edge-triggered flip-flop clocked by wclk1)
+  Path Group: wclk1
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock wclk1 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_af1/u_fifo/rgray_sync1_reg[1]/CK (DFFR_X1)          0.0000     0.0000 r
+  u_af1/u_fifo/rgray_sync1_reg[1]/Q (DFFR_X1)           0.0976     0.0976 f
+  u_af1/u_fifo/rgray_sync2_reg[1]/D (DFFR_X1)           0.0085     0.1061 f
+  data arrival time                                                0.1061
+
+  clock wclk1 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_af1/u_fifo/rgray_sync2_reg[1]/CK (DFFR_X1)                     0.0500 r
+  library hold time                                     0.0118     0.0618
+  data required time                                               0.0618
+  ------------------------------------------------------------------------------
+  data required time                                               0.0618
+  data arrival time                                               -0.1061
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0443
+
+
+  Startpoint: u_af1/u_fifo/rgray_sync1_reg[2]
+               (rising edge-triggered flip-flop clocked by wclk1)
+  Endpoint: u_af1/u_fifo/rgray_sync2_reg[2]
+               (rising edge-triggered flip-flop clocked by wclk1)
+  Path Group: wclk1
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock wclk1 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_af1/u_fifo/rgray_sync1_reg[2]/CK (DFFR_X1)          0.0000     0.0000 r
+  u_af1/u_fifo/rgray_sync1_reg[2]/Q (DFFR_X1)           0.0976     0.0976 f
+  u_af1/u_fifo/rgray_sync2_reg[2]/D (DFFR_X1)           0.0085     0.1061 f
+  data arrival time                                                0.1061
+
+  clock wclk1 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_af1/u_fifo/rgray_sync2_reg[2]/CK (DFFR_X1)                     0.0500 r
+  library hold time                                     0.0118     0.0618
+  data required time                                               0.0618
+  ------------------------------------------------------------------------------
+  data required time                                               0.0618
+  data arrival time                                               -0.1061
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0443
+
+
+  Startpoint: u_af1/u_fifo/rgray_sync1_reg[3]
+               (rising edge-triggered flip-flop clocked by wclk1)
+  Endpoint: u_af1/u_fifo/rgray_sync2_reg[3]
+               (rising edge-triggered flip-flop clocked by wclk1)
+  Path Group: wclk1
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock wclk1 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_af1/u_fifo/rgray_sync1_reg[3]/CK (DFFR_X1)          0.0000     0.0000 r
+  u_af1/u_fifo/rgray_sync1_reg[3]/Q (DFFR_X1)           0.0976     0.0976 f
+  u_af1/u_fifo/rgray_sync2_reg[3]/D (DFFR_X1)           0.0085     0.1061 f
+  data arrival time                                                0.1061
+
+  clock wclk1 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_af1/u_fifo/rgray_sync2_reg[3]/CK (DFFR_X1)                     0.0500 r
+  library hold time                                     0.0118     0.0618
+  data required time                                               0.0618
+  ------------------------------------------------------------------------------
+  data required time                                               0.0618
+  data arrival time                                               -0.1061
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0443
+
+
+  Startpoint: u_af1/u_fifo/rgray_sync1_reg[4]
+               (rising edge-triggered flip-flop clocked by wclk1)
+  Endpoint: u_af1/u_fifo/rgray_sync2_reg[4]
+               (rising edge-triggered flip-flop clocked by wclk1)
+  Path Group: wclk1
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock wclk1 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_af1/u_fifo/rgray_sync1_reg[4]/CK (DFFR_X1)          0.0000     0.0000 r
+  u_af1/u_fifo/rgray_sync1_reg[4]/Q (DFFR_X1)           0.0976     0.0976 f
+  u_af1/u_fifo/rgray_sync2_reg[4]/D (DFFR_X1)           0.0085     0.1061 f
+  data arrival time                                                0.1061
+
+  clock wclk1 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_af1/u_fifo/rgray_sync2_reg[4]/CK (DFFR_X1)                     0.0500 r
+  library hold time                                     0.0118     0.0618
+  data required time                                               0.0618
+  ------------------------------------------------------------------------------
+  data required time                                               0.0618
+  data arrival time                                               -0.1061
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0443
+
+
+  Startpoint: u_af0/u_fifo/rgray_sync1_reg[0]
+               (rising edge-triggered flip-flop clocked by wclk0)
+  Endpoint: u_af0/u_fifo/rgray_sync2_reg[0]
+               (rising edge-triggered flip-flop clocked by wclk0)
+  Path Group: wclk0
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock wclk0 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_af0/u_fifo/rgray_sync1_reg[0]/CK (DFFR_X1)          0.0000     0.0000 r
+  u_af0/u_fifo/rgray_sync1_reg[0]/Q (DFFR_X1)           0.0976     0.0976 f
+  u_af0/u_fifo/rgray_sync2_reg[0]/D (DFFR_X1)           0.0085     0.1061 f
+  data arrival time                                                0.1061
+
+  clock wclk0 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_af0/u_fifo/rgray_sync2_reg[0]/CK (DFFR_X1)                     0.0500 r
+  library hold time                                     0.0118     0.0618
+  data required time                                               0.0618
+  ------------------------------------------------------------------------------
+  data required time                                               0.0618
+  data arrival time                                               -0.1061
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0443
+
+
+  Startpoint: u_af0/u_fifo/rgray_sync1_reg[1]
+               (rising edge-triggered flip-flop clocked by wclk0)
+  Endpoint: u_af0/u_fifo/rgray_sync2_reg[1]
+               (rising edge-triggered flip-flop clocked by wclk0)
+  Path Group: wclk0
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock wclk0 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_af0/u_fifo/rgray_sync1_reg[1]/CK (DFFR_X1)          0.0000     0.0000 r
+  u_af0/u_fifo/rgray_sync1_reg[1]/Q (DFFR_X1)           0.0976     0.0976 f
+  u_af0/u_fifo/rgray_sync2_reg[1]/D (DFFR_X1)           0.0085     0.1061 f
+  data arrival time                                                0.1061
+
+  clock wclk0 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_af0/u_fifo/rgray_sync2_reg[1]/CK (DFFR_X1)                     0.0500 r
+  library hold time                                     0.0118     0.0618
+  data required time                                               0.0618
+  ------------------------------------------------------------------------------
+  data required time                                               0.0618
+  data arrival time                                               -0.1061
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0443
+
+
+  Startpoint: u_af0/u_fifo/rgray_sync1_reg[2]
+               (rising edge-triggered flip-flop clocked by wclk0)
+  Endpoint: u_af0/u_fifo/rgray_sync2_reg[2]
+               (rising edge-triggered flip-flop clocked by wclk0)
+  Path Group: wclk0
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock wclk0 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_af0/u_fifo/rgray_sync1_reg[2]/CK (DFFR_X1)          0.0000     0.0000 r
+  u_af0/u_fifo/rgray_sync1_reg[2]/Q (DFFR_X1)           0.0976     0.0976 f
+  u_af0/u_fifo/rgray_sync2_reg[2]/D (DFFR_X1)           0.0085     0.1061 f
+  data arrival time                                                0.1061
+
+  clock wclk0 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  clock reconvergence pessimism                         0.0000     0.0000
+  clock uncertainty                                     0.0500     0.0500
+  u_af0/u_fifo/rgray_sync2_reg[2]/CK (DFFR_X1)                     0.0500 r
+  library hold time                                     0.0118     0.0618
+  data required time                                               0.0618
+  ------------------------------------------------------------------------------
+  data required time                                               0.0618
+  data arrival time                                               -0.1061
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0443
+
+
+1

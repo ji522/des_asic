@@ -1,0 +1,48 @@
+ 
+****************************************
+Report : area
+Design : des_arb_soc_top
+Version: O-2018.06-SP1
+Date   : Wed Dec  2 11:05:21 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Warning: Design 'des_arb_soc_top' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: <WORK_DIR>/des_frontend_run_20261108/pdk/nangate45/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                          863
+Number of nets:                         29419
+Number of cells:                        26872
+Number of combinational cells:          22186
+Number of sequential cells:              4683
+Number of macros/black boxes:               0
+Number of buf/inv:                       4769
+Number of references:                      36
+
+Combinational area:              23692.088264
+Buf/Inv area:                     2601.746021
+Noncombinational area:           22605.743837
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                 46297.832100
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ------------------------------ 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-   Black-
+                                  Total       Total    national    national    boxes   Design
+--------------------------------  ----------  -------  ----------  ----------  ------  ----------------------------
+des_arb_soc_top                   46297.8321    100.0   2790.8720   3641.0081  0.0000  des_arb_soc_top
+u_arb/u_fifo0                      7776.5099     16.8   3004.4701   4772.0398  0.0000  sync_fifo_DATA_W65_ADDR_W4_1
+u_arb/u_fifo1                      7773.8499     16.8   3001.8101   4772.0398  0.0000  sync_fifo_DATA_W65_ADDR_W4_0
+u_des/u_axis/u_des                24315.5921     52.5  14894.9361   9420.6561  0.0000  des_pipeline_fb
+--------------------------------  ----------  -------  ----------  ----------  ------  ----------------------------
+Total                                                  23692.0883  22605.7438  0.0000
+
+1

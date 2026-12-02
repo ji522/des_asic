@@ -1,0 +1,36 @@
+**************************************************
+Report         : guidance
+
+Reference      : r:/WORK/des_arb_soc_top
+Implementation : i:/WORK/des_arb_soc_top
+Version        : O-2018.06-SP1
+Date           : Wed Dec  2 11:03:53 2026
+**************************************************
+                                         Status
+Command                 Accepted   Rejected  Unsupported  Unprocessed  Total
+----------------------------------------------------------------------------
+architecture_netlist:          2          0          0          0          2
+boundary            :          2          0          0          0          2
+boundary_netlist    :          2          0          0          0          2
+change_names        :         22          1          0          0         23
+constant            :        173          0          0          0        173
+datapath            :          2          0          0          0          2
+environment         :          3          0          0          0          3
+instance_map        :         12          0          0          0         12
+mark                :         14          0          0          0         14
+merge               :          3          0          0          0          3
+reg_constant        :          2          0          0          0          2
+replace             :          4          0          0          0          4
+ungroup             :         25          0          0          0         25
+uniquify            :          3          0          0          0          3
+ununiquify          :          1          0          0          0          1
+
+Note: If verification succeeds you can safely ignore unaccepted guidance commands.
+
+SVF files read:
+      <WORK_DIR>/asic_run/single_clock/outputs_100mhz/des_arb_soc_top.svf
+
+SVF files produced:
+  <WORK_DIR>/des_pipeline_soc_v2/asic/single_clock/formality_svf/
+    svf.txt
+1

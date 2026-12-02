@@ -1,0 +1,2 @@
+puts "CLOCK GATING: ICG cells = $n_icg"
+CLOCK GATING: ICG cells = 144

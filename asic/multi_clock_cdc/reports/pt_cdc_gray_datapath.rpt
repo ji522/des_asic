@@ -1,0 +1,34 @@
+=== Gray-Code Pointer wgray -> wgray_sync1 (Max Delay 4.0ns) ===
+Information: Expanding clock 'wclk1' to base period of 140.000 (old period was 7.000, added 38 edges). (PTE-016)
+Information: Expanding clock 'clk' to base period of 140.000 (old period was 4.000, added 68 edges). (PTE-016)
+Information: Expanding clock 'wclk0' to base period of 140.000 (old period was 10.000, added 26 edges). (PTE-016)
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-slack_lesser_than 0.0000
+	-max_paths 10
+	-sort_by slack
+Design : des_arb_cdc_top
+Version: O-2018.06-SP1
+Date   : Wed Dec  2 11:08:18 2026
+****************************************
+
+No paths with slack less than 0.0000.
+
+=== Gray-Code Pointer rgray -> rgray_sync1 (Max Delay 4.0ns) ===
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-slack_lesser_than 0.0000
+	-max_paths 10
+	-sort_by slack
+Design : des_arb_cdc_top
+Version: O-2018.06-SP1
+Date   : Wed Dec  2 11:08:18 2026
+****************************************
+
+No paths with slack less than 0.0000.
+
+1

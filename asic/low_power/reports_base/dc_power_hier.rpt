@@ -1,0 +1,52 @@
+Warning: There are 3 switching activity information conflicts. (PWR-19)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort low
+Design : des_arb_cdc_top
+Version: O-2018.06-SP1
+Date   : Wed Dec  2 11:11:19 2026
+****************************************
+
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: <WORK_DIR>/des_frontend_run_20261108/pdk/nangate45/NangateOpenCellLibrary_typical.db)
+
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+des_arb_cdc_top        5K_hvratio_1_1    NangateOpenCellLibrary
+
+
+Global Operating Voltage = 1.1  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+des_arb_cdc_top                        2.26e+03 1.03e+04 1.25e+06 1.38e+04 100.0
+  u_core/u_des/u_axis/u_des (des_pipeline_fb)
+                                       1.91e+03 4.65e+03 5.30e+05 7.09e+03  51.4
+  u_core/u_arb/u_fifo0 (sync_fifo_DATA_W65_ADDR_W4_1)
+                                         52.128 1.33e+03 1.44e+05 1.53e+03  11.1
+  u_core/u_arb/u_fifo1 (sync_fifo_DATA_W65_ADDR_W4_0)
+                                         39.004 1.43e+03 1.41e+05 1.61e+03  11.7
+  u_af1/u_fifo (async_fifo_DATA_W65_ADDR_W4_0)
+                                         89.139  898.272 1.57e+05 1.14e+03   8.3
+  u_af0/u_fifo (async_fifo_DATA_W65_ADDR_W4_1)
+                                         87.758  683.470 1.55e+05  926.560   6.7
+1

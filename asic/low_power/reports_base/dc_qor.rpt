@@ -1,0 +1,109 @@
+ 
+****************************************
+Report : qor
+Design : des_arb_cdc_top
+Version: O-2018.06-SP1
+Date   : Wed Dec  2 11:11:13 2026
+****************************************
+
+
+  Timing Path Group 'clk'
+  -----------------------------------
+  Levels of Logic:              27.00
+  Critical Path Length:          1.58
+  Critical Path Slack:           0.29
+  Critical Path Clk Period:      4.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'wclk0'
+  -----------------------------------
+  Levels of Logic:              11.00
+  Critical Path Length:          0.97
+  Critical Path Slack:           6.91
+  Critical Path Clk Period:     10.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'wclk1'
+  -----------------------------------
+  Levels of Logic:              13.00
+  Critical Path Length:          1.03
+  Critical Path Slack:           3.84
+  Critical Path Clk Period:      7.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:          5
+  Hierarchical Port Count:        787
+  Leaf Cell Count:              35350
+  Buf/Inv Cell Count:            7116
+  Buf Cell Count:                 264
+  Inv Cell Count:                6852
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:     28373
+  Sequential Cell Count:         6977
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:    29986.446423
+  Noncombinational Area: 33056.351489
+  Buf/Inv Area:           3887.324032
+  Total Buffer Area:           234.61
+  Total Inverter Area:        3652.71
+  Macro/Black Box Area:      0.000000
+  Net Area:                  0.000000
+  -----------------------------------
+  Cell Area:             63042.797912
+  Design Area:           63042.797912
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:         37571
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: <EDA_HOST>
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    6.79
+  Logic Optimization:                  4.59
+  Mapping Optimization:               25.66
+  -----------------------------------------
+  Overall Compile Time:               91.35
+  Overall Compile Wall Clock Time:    97.99
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1

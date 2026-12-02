@@ -1,0 +1,511 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : des_arb_cdc_top
+Version: O-2018.06-SP1
+Date   : Wed Dec  2 11:08:13 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: u_core/u_des/u_axis/last_rd_ptr_reg[4]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tlast
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_core/u_des/u_axis/last_rd_ptr_reg[4]/CK (DFFR_X1)   0.0000 #   0.0000 r
+  u_core/u_des/u_axis/last_rd_ptr_reg[4]/Q (DFFR_X1)    0.1118     0.1118 f
+  U2736/ZN (NOR2_X1)                                    0.1262     0.2380 r
+  U2753/ZN (AOI22_X1)                                   0.0554     0.2934 f
+  U2754/ZN (OAI211_X1)                                  0.0465     0.3399 r
+  U2758/ZN (OAI221_X1)                                  0.0470     0.3869 f
+  U2765/ZN (OAI221_X1)                                  0.0667     0.4536 r
+  U2766/ZN (OAI21_X1)                                   0.0375     0.4911 f
+  U2767/ZN (NOR2_X1)                                    0.0339     0.5250 r
+  m_axis_tlast (out)                                    0.0021     0.5271 r
+  data arrival time                                                0.5271
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  --------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.5271
+  --------------------------------------------------------------------------
+  slack (MET)                                                      1.3729
+
+
+  Startpoint: u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/valid_o_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tvalid
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/valid_o_reg/CK (DFFR_X1)
+                                                        0.0000 #   0.0000 r
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/valid_o_reg/Q (DFFR_X1)
+                                                        0.1183     0.1183 r
+  u_core/u_des/u_axis/u_des/valid_o (des_pipeline_fb)   0.0000     0.1183 r
+  m_axis_tvalid (out)                                   0.0031     0.1214 r
+  data arrival time                                                0.1214
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  --------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1214
+  --------------------------------------------------------------------------
+  slack (MET)                                                      1.7786
+
+
+  Startpoint: u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[24]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tdata[63]
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[24]/CK (DFFR_X1)
+                                                        0.0000 #   0.0000 r
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[24]/Q (DFFR_X1)
+                                                        0.1091     0.1091 r
+  u_core/u_des/u_axis/u_des/data_o[63] (des_pipeline_fb)
+                                                        0.0000     0.1091 r
+  m_axis_tdata[63] (out)                                0.0021     0.1111 r
+  data arrival time                                                0.1111
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  --------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1111
+  --------------------------------------------------------------------------
+  slack (MET)                                                      1.7889
+
+
+  Startpoint: u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[24]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tdata[62]
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[24]/CK (DFFR_X1)
+                                                        0.0000 #   0.0000 r
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[24]/Q (DFFR_X1)
+                                                        0.1091     0.1091 r
+  u_core/u_des/u_axis/u_des/data_o[62] (des_pipeline_fb)
+                                                        0.0000     0.1091 r
+  m_axis_tdata[62] (out)                                0.0021     0.1111 r
+  data arrival time                                                0.1111
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  --------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1111
+  --------------------------------------------------------------------------
+  slack (MET)                                                      1.7889
+
+
+  Startpoint: u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[16]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tdata[61]
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[16]/CK (DFFR_X1)
+                                                        0.0000 #   0.0000 r
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[16]/Q (DFFR_X1)
+                                                        0.1091     0.1091 r
+  u_core/u_des/u_axis/u_des/data_o[61] (des_pipeline_fb)
+                                                        0.0000     0.1091 r
+  m_axis_tdata[61] (out)                                0.0021     0.1111 r
+  data arrival time                                                0.1111
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  --------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1111
+  --------------------------------------------------------------------------
+  slack (MET)                                                      1.7889
+
+
+  Startpoint: u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[16]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tdata[60]
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[16]/CK (DFFR_X1)
+                                                        0.0000 #   0.0000 r
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[16]/Q (DFFR_X1)
+                                                        0.1091     0.1091 r
+  u_core/u_des/u_axis/u_des/data_o[60] (des_pipeline_fb)
+                                                        0.0000     0.1091 r
+  m_axis_tdata[60] (out)                                0.0021     0.1111 r
+  data arrival time                                                0.1111
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  --------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1111
+  --------------------------------------------------------------------------
+  slack (MET)                                                      1.7889
+
+
+  Startpoint: u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[8]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tdata[59]
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[8]/CK (DFFR_X1)
+                                                        0.0000 #   0.0000 r
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[8]/Q (DFFR_X1)
+                                                        0.1091     0.1091 r
+  u_core/u_des/u_axis/u_des/data_o[59] (des_pipeline_fb)
+                                                        0.0000     0.1091 r
+  m_axis_tdata[59] (out)                                0.0021     0.1111 r
+  data arrival time                                                0.1111
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  --------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1111
+  --------------------------------------------------------------------------
+  slack (MET)                                                      1.7889
+
+
+  Startpoint: u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[8]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tdata[58]
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[8]/CK (DFFR_X1)
+                                                        0.0000 #   0.0000 r
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[8]/Q (DFFR_X1)
+                                                        0.1091     0.1091 r
+  u_core/u_des/u_axis/u_des/data_o[58] (des_pipeline_fb)
+                                                        0.0000     0.1091 r
+  m_axis_tdata[58] (out)                                0.0021     0.1111 r
+  data arrival time                                                0.1111
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  --------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1111
+  --------------------------------------------------------------------------
+  slack (MET)                                                      1.7889
+
+
+  Startpoint: u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tdata[57]
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[0]/CK (DFFR_X1)
+                                                        0.0000 #   0.0000 r
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/L_o_reg[0]/Q (DFFR_X1)
+                                                        0.1091     0.1091 r
+  u_core/u_des/u_axis/u_des/data_o[57] (des_pipeline_fb)
+                                                        0.0000     0.1091 r
+  m_axis_tdata[57] (out)                                0.0021     0.1111 r
+  data arrival time                                                0.1111
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  --------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1111
+  --------------------------------------------------------------------------
+  slack (MET)                                                      1.7889
+
+
+  Startpoint: u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: m_axis_tdata[56]
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[0]/CK (DFFR_X1)
+                                                        0.0000 #   0.0000 r
+  u_core/u_des/u_axis/u_des/pipe_stages[15].u_round/R_o_reg[0]/Q (DFFR_X1)
+                                                        0.1091     0.1091 r
+  u_core/u_des/u_axis/u_des/data_o[56] (des_pipeline_fb)
+                                                        0.0000     0.1091 r
+  m_axis_tdata[56] (out)                                0.0021     0.1111 r
+  data arrival time                                                0.1111
+
+  clock clk (rise edge)                                 4.0000     4.0000
+  clock network delay (ideal)                           0.0000     4.0000
+  clock uncertainty                                    -0.1000     3.9000
+  output external delay                                -2.0000     1.9000
+  data required time                                               1.9000
+  --------------------------------------------------------------------------
+  data required time                                               1.9000
+  data arrival time                                               -0.1111
+  --------------------------------------------------------------------------
+  slack (MET)                                                      1.7889
+
+
+  Startpoint: u_af0/u_fifo/wfull_r_reg
+              (rising edge-triggered flip-flop clocked by wclk0)
+  Endpoint: s0_axis_tready
+            (output port clocked by wclk0)
+  Path Group: wclk0
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock wclk0 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_af0/u_fifo/wfull_r_reg/CK (DFFR_X1)                 0.0000 #   0.0000 r
+  u_af0/u_fifo/wfull_r_reg/Q (DFFR_X1)                  0.1200     0.1200 r
+  u_af0/u_fifo/wfull (async_fifo_DATA_W65_ADDR_W4_1)    0.0000     0.1200 r
+  U2367/ZN (INV_X1)                                     0.0246     0.1446 f
+  s0_axis_tready (out)                                  0.0026     0.1472 f
+  data arrival time                                                0.1472
+
+  clock wclk0 (rise edge)                              10.0000    10.0000
+  clock network delay (ideal)                           0.0000    10.0000
+  clock uncertainty                                    -0.1000     9.9000
+  output external delay                                -2.0000     7.9000
+  data required time                                               7.9000
+  --------------------------------------------------------------------------
+  data required time                                               7.9000
+  data arrival time                                               -0.1472
+  --------------------------------------------------------------------------
+  slack (MET)                                                      7.7528
+
+
+  Startpoint: u_af0/u_fifo/wfull_r_reg
+              (rising edge-triggered flip-flop clocked by wclk0)
+  Endpoint: fifo0_full (output port clocked by wclk0)
+  Path Group: wclk0
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock wclk0 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_af0/u_fifo/wfull_r_reg/CK (DFFR_X1)                 0.0000 #   0.0000 r
+  u_af0/u_fifo/wfull_r_reg/Q (DFFR_X1)                  0.1200     0.1200 r
+  u_af0/u_fifo/wfull (async_fifo_DATA_W65_ADDR_W4_1)    0.0000     0.1200 r
+  fifo0_full (out)                                      0.0031     0.1231 r
+  data arrival time                                                0.1231
+
+  clock wclk0 (rise edge)                              10.0000    10.0000
+  clock network delay (ideal)                           0.0000    10.0000
+  clock uncertainty                                    -0.1000     9.9000
+  output external delay                                -2.0000     7.9000
+  data required time                                               7.9000
+  --------------------------------------------------------------------------
+  data required time                                               7.9000
+  data arrival time                                               -0.1231
+  --------------------------------------------------------------------------
+  slack (MET)                                                      7.7769
+
+
+  Startpoint: u_af1/u_fifo/wfull_r_reg
+              (rising edge-triggered flip-flop clocked by wclk1)
+  Endpoint: s1_axis_tready
+            (output port clocked by wclk1)
+  Path Group: wclk1
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock wclk1 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_af1/u_fifo/wfull_r_reg/CK (DFFR_X1)                 0.0000 #   0.0000 r
+  u_af1/u_fifo/wfull_r_reg/Q (DFFR_X1)                  0.1200     0.1200 r
+  u_af1/u_fifo/wfull (async_fifo_DATA_W65_ADDR_W4_0)    0.0000     0.1200 r
+  U2398/ZN (INV_X1)                                     0.0246     0.1446 f
+  s1_axis_tready (out)                                  0.0026     0.1472 f
+  data arrival time                                                0.1472
+
+  clock wclk1 (rise edge)                               7.0000     7.0000
+  clock network delay (ideal)                           0.0000     7.0000
+  clock uncertainty                                    -0.1000     6.9000
+  output external delay                                -2.0000     4.9000
+  data required time                                               4.9000
+  --------------------------------------------------------------------------
+  data required time                                               4.9000
+  data arrival time                                               -0.1472
+  --------------------------------------------------------------------------
+  slack (MET)                                                      4.7528
+
+
+  Startpoint: u_af1/u_fifo/wfull_r_reg
+              (rising edge-triggered flip-flop clocked by wclk1)
+  Endpoint: fifo1_full (output port clocked by wclk1)
+  Path Group: wclk1
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  des_arb_cdc_top    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock wclk1 (rise edge)                               0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_af1/u_fifo/wfull_r_reg/CK (DFFR_X1)                 0.0000 #   0.0000 r
+  u_af1/u_fifo/wfull_r_reg/Q (DFFR_X1)                  0.1200     0.1200 r
+  u_af1/u_fifo/wfull (async_fifo_DATA_W65_ADDR_W4_0)    0.0000     0.1200 r
+  fifo1_full (out)                                      0.0031     0.1231 r
+  data arrival time                                                0.1231
+
+  clock wclk1 (rise edge)                               7.0000     7.0000
+  clock network delay (ideal)                           0.0000     7.0000
+  clock uncertainty                                    -0.1000     6.9000
+  output external delay                                -2.0000     4.9000
+  data required time                                               4.9000
+  --------------------------------------------------------------------------
+  data required time                                               4.9000
+  data arrival time                                               -0.1231
+  --------------------------------------------------------------------------
+  slack (MET)                                                      4.7769
+
+
+1
