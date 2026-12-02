@@ -1,0 +1,69 @@
+Design Module List
+
+Total Module Definition Coverage Summary 
+SCORE  LINE   COND   TOGGLE 
+ 77.43  87.47  79.18  65.65 
+
+
+Total modules in report: 37
+-------------------------------------------------------------------------------
+SCORE              LINE     COND     TOGGLE   NAME                  
+ 41.35             --       --        41.35   des_arb_soc_top       
+ 49.66              76.07   --        23.25   tb_axis_arb_sat       
+ 53.04             --       --        53.04   axil_if               
+ 56.04              79.74    75.00    13.39   tb_axis_arb2          
+ 62.88             --       --        62.88   des_arb_cdc_top       
+ 63.57              80.64    40.00    70.08   tb_des_axil           
+ 65.58              88.10    80.77    27.86   axis_arb_regs         
+ 66.05              80.84    50.00    67.32   tb_des_arb_soc        
+ 68.50              82.61    66.67    56.21   tb_des_soc            
+ 68.51              74.07    75.00    56.46   tb_des_arb_cdc_soc    
+ 69.25              84.29    51.61    71.86   tb_des_axis_cdc       
+ 69.48              91.19   100.00    17.24   tb_axis_arb_corner    
+ 69.74              84.21    90.10    34.90   axis_arb2             
+                   
+  ---------------- 
+  SCORE              LINE     COND     TOGGLE   NAME                
+   64.11              84.21    90.10    18.03   axis_arb2           
+                   
+----------------   
+SCORE              LINE     COND     TOGGLE   NAME                  
+ 71.18              86.49    28.57    98.50   tb_des_boundary       
+ 72.86              88.97    34.38    95.23   tb_des_axis_wrap      
+ 75.29              92.00    40.00    93.87   tb_des_cdc            
+ 76.78             100.00    87.72    42.62   axil_2to1_demux       
+ 77.78              55.56   --       100.00   tb_des_uvm            
+ 80.00             100.00   --        60.00   reset_sync            
+ 81.53              93.43    56.25    94.91   tb_des_pipeline_fb_v2 
+ 84.62              69.23   --       100.00   tb_des_soc_uvm        
+ 85.22             100.00    66.67    89.00   async_axis_fifo       
+ 85.79             100.00    88.89    68.48   des_soc_top           
+                   
+  ---------------- 
+  SCORE              LINE     COND     TOGGLE   NAME                
+   82.77             100.00    88.89    59.42   des_soc_top         
+                   
+----------------   
+SCORE              LINE     COND     TOGGLE   NAME                  
+ 87.05             100.00   --        74.11   des_axis_cdc_top      
+ 89.21              98.59    97.14    71.90   des_axil_regs         
+ 90.14              93.75    77.78    98.90   axis_protocol_check   
+ 90.18              92.86    83.33    94.33   des_if                
+ 90.72             100.00    83.33    88.82   sync_fifo             
+ 93.83             100.00    85.71    95.76   des_axis_wrap         
+ 95.00             100.00   --        90.00   toggle_sync           
+ 95.83             100.00   --        91.67   sync_2ff              
+ 97.50             100.00   100.00    92.50   axis_arb_check        
+ 97.67             100.00   --        95.34   des_cdc_top           
+ 98.75              96.30   100.00    99.96   key_ram_gen           
+ 99.59             --       100.00    99.18   des_pipeline_fb       
+ 99.81             100.00   --        99.62   async_fifo            
+                   
+  ---------------- 
+  SCORE              LINE     COND     TOGGLE   NAME                
+   99.81             100.00   --        99.63   async_fifo          
+                   
+----------------   
+SCORE              LINE     COND     TOGGLE   NAME                  
+ 99.93             100.00   --        99.87   des_pipe_round_fb     
+

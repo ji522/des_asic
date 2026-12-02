@@ -1,0 +1,30 @@
+Design Module List
+
+Total Module Definition Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 58.90  82.78  69.62  38.13  40.00  63.96 
+
+
+Total modules in report: 19
+-------------------------------------------------------------------------------
+SCORE  LINE   COND   TOGGLE FSM    BRANCH NAME               
+  0.00   0.00 --       0.00 --       0.00 sync_2ff           
+  0.00   0.00 --       0.00 --       0.00 toggle_sync        
+ 36.15 --     --      36.15 --     --     des_arb_soc_top    
+ 38.83 --      50.00  16.48 --      50.00 des_pipeline_fb    
+ 53.75  73.81  67.95  15.36 --      57.89 axis_arb_regs      
+ 54.30  70.42  70.00  27.99 --      48.78 des_axil_regs      
+ 60.20 --      66.67  53.74 --     --     des_soc_top        
+ 62.88 --     --      62.88 --     --     des_arb_cdc_top    
+ 63.42  74.07  75.00  56.46 --      48.15 tb_des_arb_cdc_soc 
+ 63.59  75.00  69.31  39.47 --      70.59 axis_arb2          
+ 65.38  77.78 100.00  23.39  40.00  85.71 key_ram_gen        
+ 67.42  95.00  72.81  30.80 --      71.05 axil_2to1_demux    
+ 79.10  88.89  66.67  77.50 --      83.33 axis_arb_check     
+ 86.67 100.00 --      60.00 --     100.00 reset_sync         
+ 87.18 100.00  71.43  77.29 --     100.00 des_axis_wrap      
+ 87.87 100.00  75.00  76.47 --     100.00 sync_fifo          
+ 88.92 100.00  66.67  89.00 --     100.00 async_axis_fifo    
+ 92.48  90.38 --      87.07 --     100.00 des_pipe_round_fb  
+ 92.82 100.00 --      78.46 --     100.00 async_fifo         
+

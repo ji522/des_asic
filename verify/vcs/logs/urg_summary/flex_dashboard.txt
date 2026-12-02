@@ -1,0 +1,49 @@
+Dashboard
+
+Date: Wed Dec  2 11:01:20 2026
+
+User: <USER>
+
+Version: O-2018.09-SP2
+Command line: urg -full64 -flex_merge modules -dir <WORK_DIR>/vcs_cov/cov_db/t01_dir.vdb <WORK_DIR>/vcs_cov/cov_db/t02_boundary.vdb <WORK_DIR>/vcs_cov/cov_db/t05_uvm.vdb <WORK_DIR>/vcs_cov/cov_db/t06_cdc.vdb <WORK_DIR>/vcs_cov/cov_db/t07_axis.vdb <WORK_DIR>/vcs_cov/cov_db/t08_axil.vdb <WORK_DIR>/vcs_cov/cov_db/t09_soc.vdb <WORK_DIR>/vcs_cov/cov_db/t11_soc_uvm.vdb <WORK_DIR>/vcs_cov/cov_db/t12_axis_cdc.vdb <WORK_DIR>/vcs_cov/cov_db/t13_arb.vdb <WORK_DIR>/vcs_cov/cov_db/t14_arb_corner.vdb <WORK_DIR>/vcs_cov/cov_db/t15_arb_sat.vdb <WORK_DIR>/vcs_cov/cov_db/t16_arb_soc.vdb <WORK_DIR>/vcs_cov/cov_db/t17_arb_cdc.vdb -dbname <WORK_DIR>/vcs_cov/cov_merged.vdb -report <WORK_DIR>/vcs_cov/urgReport -format text 
+
+Number of tests: 14
+
+-------------------------------------------------------------------------------
+Total Coverage Summary 
+SCORE  LINE   COND   TOGGLE GROUP  
+ 68.94  45.11  75.81  76.61  78.22 
+
+
+-------------------------------------------------------------------------------
+Hierarchical coverage data for top-level instances 
+SCORE  LINE   COND   TOGGLE NAME                  
+  0.00   0.00 --       0.00 sync_2ff              
+ 56.00  82.03  70.48  15.49 tb_axis_arb2          
+ 62.00  86.06  79.43  20.52 tb_axis_arb_corner    
+ 53.97  79.28  63.20  19.43 tb_axis_arb_sat       
+ 50.70  21.93  72.53  57.64 tb_des_arb_cdc_soc    
+ 52.23  21.22  76.96  58.53 tb_des_arb_soc        
+ 78.43  82.59  84.71  67.99 tb_des_axil           
+ 72.96  57.44  72.78  88.66 tb_des_axis_cdc       
+ 73.37  56.09  72.45  91.57 tb_des_axis_wrap      
+ 71.71  35.81  80.70  98.62 tb_des_boundary       
+ 79.19  56.97  88.68  91.92 tb_des_cdc            
+ 78.62  56.32  88.14  91.39 tb_des_pipeline_fb_v2 
+ 58.41  27.75  76.36  71.11 tb_des_soc            
+ 74.63  56.91  77.46  89.51 tb_des_soc_uvm        
+ 81.05  56.06  95.92  91.17 tb_des_uvm            
+  0.00   0.00 --       0.00 toggle_sync           
+
+
+-------------------------------------------------------------------------------
+Total Module Definition Coverage Summary 
+SCORE  LINE   COND   TOGGLE 
+ 77.40  87.51  79.02  65.66 
+
+
+-------------------------------------------------------------------------------
+Total Groups Coverage Summary 
+SCORE  INST SCORE WEIGHT 
+ 78.22  81.85     1      
+

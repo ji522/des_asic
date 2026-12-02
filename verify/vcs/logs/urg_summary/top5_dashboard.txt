@@ -1,0 +1,36 @@
+Dashboard
+
+Date: Wed Dec  2 11:01:21 2026
+
+User: <USER>
+
+Version: O-2018.09-SP2
+Command line: urg -full64 -dir <WORK_DIR>/vcs_cov/cov_db/t17_arb_cdc.vdb -report <WORK_DIR>/vcs_cov/urgReport_top5 -format text 
+
+Number of tests: 1
+
+-------------------------------------------------------------------------------
+Total Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH GROUP  
+ 53.94  21.89  72.53  57.58  40.00  72.73  58.89 
+
+
+-------------------------------------------------------------------------------
+Hierarchical coverage data for top-level instances 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH NAME               
+  0.00   0.00 --       0.00 --       0.00 sync_2ff           
+ 53.23  21.93  72.53  57.64  40.00  74.04 tb_des_arb_cdc_soc 
+  0.00   0.00 --       0.00 --       0.00 toggle_sync        
+
+
+-------------------------------------------------------------------------------
+Total Module Definition Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 61.25  83.45  72.51  40.95  40.00  69.33 
+
+
+-------------------------------------------------------------------------------
+Total Groups Coverage Summary 
+SCORE  WEIGHT 
+ 58.89 1      
+

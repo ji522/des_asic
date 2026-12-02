@@ -1,0 +1,26 @@
+#!SPYGLASS_PROJECT_FILE#!
+
+read_file -type verilog "../../rtl/core/key_ram_gen.v"
+read_file -type verilog "../../rtl/core/des_pipe_round_fb.v"
+read_file -type verilog "../../rtl/core/des_pipeline_fb.v"
+read_file -type verilog "../../rtl/cdc/cdc_sync.v"
+read_file -type verilog "../../rtl/cdc/async_fifo.v"
+read_file -type verilog "../../rtl/cdc/async_axis_fifo.v"
+read_file -type verilog "../../rtl/axi/sync_fifo.v"
+read_file -type verilog "../../rtl/axi/des_axis_wrap.v"
+read_file -type verilog "../../rtl/axi/des_axil_regs.v"
+read_file -type verilog "../../rtl/axi/axis_arb2.v"
+read_file -type verilog "../../rtl/axi/axis_arb_regs.v"
+read_file -type verilog "../../rtl/axi/axil_2to1_demux.v"
+read_file -type verilog "../../rtl/top/des_soc_top.v"
+read_file -type verilog "../../rtl/top/des_arb_soc_top.v"
+read_file -type verilog "../../rtl/top/des_arb_cdc_top.v"
+
+read_file -type sgdc "cdc.sgdc"
+
+set_option top "des_arb_cdc_top"
+set_option language_mode mixed
+set_option enableSV yes
+set_option projectwdir "./wdir"
+set_option enable_save_restore no
+set_option incdir "../../rtl/core"

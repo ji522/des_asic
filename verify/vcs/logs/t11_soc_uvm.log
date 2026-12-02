@@ -1,0 +1,514 @@
+=== compile t11_soc_uvm ===
+                         Chronologic VCS (TM)
+       Version O-2018.09-SP2_Full64 -- Wed Dec  2 10:59:41 2026
+               Copyright (c) 1991-2018 by Synopsys Inc.
+                         ALL RIGHTS RESERVED
+
+This program is proprietary and confidential information of Synopsys Inc.
+and may be used and disclosed only as authorized in a license agreement
+controlling such use and disclosure.
+
+Parsing design file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_pkg.sv'
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/macros/uvm_version_defines.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/macros/uvm_global_defines.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/macros/uvm_message_defines.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/macros/uvm_phase_defines.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/macros/uvm_object_defines.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/macros/uvm_printer_defines.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/macros/uvm_tlm_defines.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm_imps.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/macros/uvm_tlm_defines.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/macros/uvm_sequence_defines.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/macros/uvm_callback_defines.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/macros/uvm_reg_defines.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/macros/uvm_deprecated_defines.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dpi/uvm_dpi.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dpi/uvm_hdl.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dpi/uvm_dpi.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dpi/uvm_svcmd_dpi.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dpi/uvm_dpi.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dpi/uvm_regex.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dpi/uvm_dpi.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_coreservice.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_version.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_object_globals.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_misc.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_object.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_pool.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_queue.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_factory.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_registry.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_spell_chkr.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_resource.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_resource_specializations.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_resource_db.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_config_db.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_printer.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_comparer.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_packer.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_links.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_tr_database.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_tr_stream.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_recorder.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_event_callback.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_event.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_barrier.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_callback.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_callback.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_report_message.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_report_catcher.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_report_server.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_report_handler.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_report_object.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_transaction.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_phase.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_domain.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_bottomup_phase.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_topdown_phase.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_task_phase.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_common_phases.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_runtime_phases.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_component.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_root.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_component.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_objection.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_heartbeat.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_globals.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_cmdline_processor.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_traversal.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_base.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dap/uvm_dap.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dap/uvm_set_get_dap_base.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dap/uvm_dap.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dap/uvm_simple_lock_dap.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dap/uvm_dap.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dap/uvm_get_to_lock_dap.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dap/uvm_dap.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dap/uvm_set_before_get_dap.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dap/uvm_dap.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm_ifs.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_sqr_ifs.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_port_base.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm_imps.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_imps.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_ports.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_exports.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_analysis_port.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm_fifo_base.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm_fifos.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm_req_rsp.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_sqr_connections.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_pair.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_policies.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_in_order_comparator.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_algorithmic_comparator.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_random_stimulus.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_subscriber.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_monitor.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_driver.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_push_driver.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_scoreboard.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_agent.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_env.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_test.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/comps/uvm_comps.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_sequence_item.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_sequencer_base.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_sequencer_analysis_fifo.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_sequencer_param_base.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_sequencer.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_push_sequencer.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_sequence_base.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_sequence.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_sequence_library.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_sequence_builtin.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/seq/uvm_seq.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2_defines.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2_time.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2_generic_payload.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2_ifs.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2_imps.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2_ports.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2_exports.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2_sockets_base.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2_sockets.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_item.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_adapter.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_predictor.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_sequence.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_cbs.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_backdoor.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_field.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_vreg_field.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_indirect.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_fifo.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_file.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_mem_mam.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_vreg.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_mem.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_map.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_block.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/sequences/uvm_reg_hw_reset_seq.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/sequences/uvm_reg_bit_bash_seq.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/sequences/uvm_mem_walk_seq.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/sequences/uvm_mem_access_seq.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/sequences/uvm_reg_access_seq.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/sequences/uvm_reg_mem_shared_access_seq.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/sequences/uvm_reg_mem_built_in_seq.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/sequences/uvm_reg_mem_hdl_paths_seq.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/snps_uvm_reg_bank.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Back to file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/rtl/core/des_pipe_round_fb.v'
+Parsing included file '<WORK_DIR>/des_pipeline_soc_v2/rtl/core/sbox_funcs.v'.
+Back to file '<WORK_DIR>/des_pipeline_soc_v2/rtl/core/des_pipe_round_fb.v'.
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/rtl/core/des_pipeline_fb.v'
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/rtl/core/key_ram_gen.v'
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/rtl/axi/des_axis_wrap.v'
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/rtl/axi/des_axil_regs.v'
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/rtl/top/des_soc_top.v'
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/verify/sv/des_if.sv'
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/verify/sv/axil_if.sv'
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv'
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv'.
+Parsing included file '<WORK_DIR>/des_pipeline_soc_v2/verify/params.vh'.
+Back to file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv'.
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_axil_agent_pkg.sv'
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_axil_agent_pkg.sv'.
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_ral_frontdoor.sv'
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_ral_frontdoor.sv'.
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_ral_pkg.sv'
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_ral_pkg.sv'.
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_ral_adapter.sv'
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_ral_adapter.sv'.
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_env_pkg.sv'
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_env_pkg.sv'.
+Parsing included file '<WORK_DIR>/des_pipeline_soc_v2/verify/params.vh'.
+Back to file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_env_pkg.sv'.
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_test_pkg.sv'
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_test_pkg.sv'.
+Parsing design file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/tb_des_soc_uvm.sv'
+Parsing included file '<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/tb_des_soc_uvm.sv'.
+Top Level Modules:
+       tb_des_soc_uvm
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+
+15 modules and 0 UDP read.
+recompiling package vcs_paramclassrepository
+recompiling package _vcs_DPI_package
+recompiling package uvm_pkg
+recompiling module des_pipe_round_fb
+recompiling module des_soc_top
+recompiling module des_if
+recompiling module axil_if
+recompiling package des_uvm_pkg
+recompiling package des_axil_pkg
+recompiling package des_ral_frontdoor_pkg
+recompiling package des_ral_pkg
+recompiling package des_ral_adapter_pkg
+recompiling package des_soc_env_pkg
+recompiling package des_soc_test_pkg
+recompiling module tb_des_soc_uvm
+All of 15 modules done
+rm -f _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+g++ -w  -pipe -DVCS -DUVM_DPI_DO_TYPE_CHECK -fPIC -O -I<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/include    -c <SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/dpi/uvm_dpi.cc
+if [ -x ../simv ]; then chmod -x ../simv; fi
+g++  -o ../simv    -Wl,-rpath-link=./ -Wl,-rpath='$ORIGIN'/simv.daidir/ -Wl,-rpath=./simv.daidir/ -Wl,-rpath='$ORIGIN'/simv.daidir//scsim.db.dir  -rdynamic  -Wl,-rpath=<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/linux64/lib -L<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/linux64/lib  <SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/linux64/lib/vpdlogstub.o uvm_dpi.o   objs/amcQw_d.o   _91960_archive_1.so  SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o          -lzerosoft_rt_stubs -lvirsim -lerrorinf -lsnpsmalloc -lvfs    -lvcsnew -lsimprofile -luclinative <SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive -lvcsucli -Wl,-no-whole-archive       ./../simv.daidir/vc_hdrs.o    <SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../simv up to date
+CPU time: 4.698 seconds to compile + .181 seconds to elab + .281 seconds to link
+=== run t11_soc_uvm ===
+Chronologic VCS simulator copyright 1991-2018
+Contains Synopsys proprietary information.
+Compiler version O-2018.09-SP2_Full64; Runtime version O-2018.09-SP2_Full64;  Dec  2 10:59 2026
+UVM_INFO <SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test des_soc_override_test...
+
+Note-[FCICIO] Instance coverage is ON
+<WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv, 165
+des_uvm_pkg, "des_uvm_pkg::des_uvm_coverage::cg"
+  Instance coverage is set (option.per_instance = 1) for covergroup 
+  'des_uvm_pkg::des_uvm_coverage::cg'
+  
+  Covergroup Instance: tb_des_soc_uvm.me.obj.cg 
+  Design hierarchy: des_uvm_pkg
+
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_env_pkg.sv(121) @ 0: uvm_test_top.env [SOC_ENV] RAL 闭环就绪: predictor=active(mon->predictor) auto_predict=0
+UVM_INFO <SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_root.svh(589) @ 0: reporter [UVMTOP] UVM testbench topology:
+------------------------------------------------------------------------------
+Name                       Type                                    Size  Value
+------------------------------------------------------------------------------
+uvm_test_top               des_soc_override_test                   -     @349 
+  env                      des_soc_env                             -     @398 
+    axil_agent             axil_agent                              -     @419 
+      drv                  axil_driver                             -     @805 
+        rsp_port           uvm_analysis_port                       -     @824 
+        seq_item_port      uvm_seq_item_pull_port                  -     @814 
+      mon                  axil_monitor                            -     @649 
+        ap                 uvm_analysis_port                       -     @658 
+      sqr                  uvm_sequencer                           -     @668 
+        rsp_export         uvm_analysis_export                     -     @677 
+        seq_item_export    uvm_seq_item_pull_imp                   -     @795 
+        arbitration_queue  array                                   0     -    
+        lock_queue         array                                   0     -    
+        num_last_reqs      integral                                32    'd1  
+        num_last_rsps      integral                                32    'd1  
+    cov                    des_uvm_coverage                        -     @594 
+    data_agent             des_agent                               -     @410 
+      drv                  des_driver                              -     @999 
+        ap_exp             uvm_analysis_port                       -     @1028
+        rsp_port           uvm_analysis_port                       -     @1018
+        seq_item_port      uvm_seq_item_pull_port                  -     @1008
+      mon                  des_monitor                             -     @843 
+        ap_obs             uvm_analysis_port                       -     @852 
+      rdy                  des_ready_driver                        -     @1038
+        rsp_port           uvm_analysis_port                       -     @1057
+        seq_item_port      uvm_seq_item_pull_port                  -     @1047
+      sqr                  uvm_sequencer                           -     @862 
+        rsp_export         uvm_analysis_export                     -     @871 
+        seq_item_export    uvm_seq_item_pull_imp                   -     @989 
+        arbitration_queue  array                                   0     -    
+        lock_queue         array                                   0     -    
+        num_last_reqs      integral                                32    'd1  
+        num_last_rsps      integral                                32    'd1  
+    predictor              uvm_reg_predictor #(axil_seq_item_dbg)  -     @615 
+      bus_in               uvm_analysis_imp                        -     @628 
+      reg_ap               uvm_analysis_port                       -     @638 
+    sb                     des_uvm_scoreboard                      -     @565 
+      exp_export           uvm_analysis_imp_exp                    -     @574 
+      obs_export           uvm_analysis_imp_obs                    -     @584 
+    vseqr                  des_virtual_sequencer                   -     @428 
+      rsp_export           uvm_analysis_export                     -     @437 
+      seq_item_export      uvm_seq_item_pull_imp                   -     @555 
+      arbitration_queue    array                                   0     -    
+      lock_queue           array                                   0     -    
+      num_last_reqs        integral                                32    'd1  
+      num_last_rsps        integral                                32    'd1  
+------------------------------------------------------------------------------
+
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_test_pkg.sv(168) @ 175000: uvm_test_top [TEST] === T5 factory override ===
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_test_pkg.sv(89) @ 175000: uvm_test_top [TEST] === T1 RAL 基本读写与 Predictor 镜像同步 ===
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_test_pkg.sv(133) @ 680000: uvm_test_top [TEST] === T2 RAL 只读寄存器硬件保护校验 ===
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_test_pkg.sv(154) @ 770000: uvm_test_top [TEST] === T3 RAL mirror/update ===
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_env_pkg.sv(252) @ 830000: uvm_test_top.env.vseqr@@vseq [VSEQ] === SoC 阶段1：RAL 配置 + 加密向量（28 笔） ===
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_env_pkg.sv(256) @ 2960000: uvm_test_top.env.vseqr@@vseq [VSEQ] === SoC 阶段2：RAL 配置 + 解密向量（14 笔） ===
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_env_pkg.sv(259) @ 4280000: uvm_test_top.env.vseqr@@vseq [VSEQ] === SoC 阶段3：加密 × 随机反压 + 在途换钥硬件拦截（8 笔） ===
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_env_pkg.sv(292) @ 5330000: uvm_test_top.env.vseqr@@vseq [VSEQ] === SoC 阶段4：解密 × 随机反压（8 笔） ===
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_env_pkg.sv(305) @ 6195000: uvm_test_top.env.vseqr@@vseq [VSEQ] 控制面+数据面协同回归完成，在途保护检查=3
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(287) @ 6195000: uvm_test_top.env.cov [COV] ========== COVERAGE ==========
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(288) @ 6195000: uvm_test_top.env.cov [COV]   采样拍数 : 610
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(289) @ 6195000: uvm_test_top.env.cov [COV]   covergroup 总覆盖率 : 100.00%
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(290) @ 6195000: uvm_test_top.env.cov [COV] ========== GAP DISTRIBUTION ==========
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(294) @ 6195000: uvm_test_top.env.cov [COV]   stage0 PHASE1 enc : gap=0:12  gap=1:4  gap=2-4:12  gap>4:0
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(294) @ 6195000: uvm_test_top.env.cov [COV]   stage1 PHASE2 dec : gap=0:5  gap=1:2  gap=2-4:7  gap>4:0
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(294) @ 6195000: uvm_test_top.env.cov [COV]   stage2 PHASE3 enc+stall : gap=0:2  gap=1:1  gap=2-4:5  gap>4:0
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(294) @ 6195000: uvm_test_top.env.cov [COV]   stage3 PHASE4 dec+stall : gap=0:3  gap=1:0  gap=2-4:5  gap>4:0
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(296) @ 6195000: uvm_test_top.env.cov [COV]   TOTAL           : gap=0:22  gap=1:7  gap=2:6  gap=3:13  gap=4:10  gap>4:0  (txns=58)
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(304) @ 6195000: uvm_test_top.env.cov [COV]   gap coverage : PASS (phases with all 3 bins: 3/4)
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(309) @ 6195000: uvm_test_top.env.cov [COV] ========== STALL / FREE DISTRIBUTION ==========
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(310) @ 6195000: uvm_test_top.env.cov [COV]   stall_len draws=11 : 4:11  
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(312) @ 6195000: uvm_test_top.env.cov [COV]   free_len  draws=11 : 0:4  1:0  2:3  3:4
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(151) @ 6195000: uvm_test_top.env.sb [SCB] ========== SCOREBOARD ==========
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(152) @ 6195000: uvm_test_top.env.sb [SCB]   push / cmp   : 58 / 58
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(153) @ 6195000: uvm_test_top.env.sb [SCB]   mismatch     : 0
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(154) @ 6195000: uvm_test_top.env.sb [SCB]   X/Z          : 0
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_uvm_pkg.sv(155) @ 6195000: uvm_test_top.env.sb [SCB]   extra output : 0
+UVM_INFO <WORK_DIR>/des_pipeline_soc_v2/verify/uvm/des_soc_test_pkg.sv(211) @ 6195000: uvm_test_top [TEST] SoC 汇总: ral_checks=11 err=0 scb=58/58 cov=100.00%
+
+**** SOC RAL TEST PASS : 11 ral_checks, 58/58 beats, cov=100.00% ****
+UVM_INFO <SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_report_server.svh(894) @ 6195000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   32
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[COV]    13
+[RNTST]     1
+[SCB]     5
+[SOC_ENV]     1
+[TEST]     5
+[UVM/RELNOTES]     1
+[UVMTOP]     1
+[VSEQ]     5
+
+$finish called from file "<SYNOPSYS_ROOT>/vcs/O-2018.09-SP2/etc/uvm-1.2/base/uvm_root.svh", line 527.
+[SVA COV] A1 fail=0 fire=15
+[SVA COV] A2 fail=0 fire=15
+[SVA COV] A3 fail=0 fire=73
+[SVA COV] A4 fail=0 fire=0
+[SVA COV] A5 fail=0 fire=611
+$finish at simulation time              6195000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 6195000 ps
+CPU Time:      0.180 seconds;       Data structure size:   0.5Mb
+Wed Dec  2 10:59:46 2026

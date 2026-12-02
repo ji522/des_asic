@@ -1,0 +1,14 @@
+// =====================================================================
+// cdc.sgdc —— 多时钟 2 通道安全加密前端顶层 des_arb_cdc_top 的 SpyGlass CDC 约束
+// 时钟域：wclk0 10ns (100MHz) / wclk1 7ns (142.8MHz) / clk 4ns (250MHz)
+// =====================================================================
+current_design des_arb_cdc_top
+
+clock -name wclk0 -period 10.0 -edge {0.0 5.0}
+clock -name wclk1 -period 7.0  -edge {0.0 3.5}
+clock -name clk   -period 4.0  -edge {0.0 2.0}
+
+// 三路外部复位均为低有效异步复位（顶层经 reset_sync 单源同步释放）
+reset -name wrst0_n -async -value 0
+reset -name wrst1_n -async -value 0
+reset -name rst_n   -async -value 0
