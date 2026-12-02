@@ -1,0 +1,47 @@
+# Simulation & waveform intermediates
+_sim_*/
+xsim.dir/
+csrc/
+simv
+simv.daidir/
+ucli.key
+vc_hdrs.h
+*.pb
+*.wdb
+*.vcd
+*.fsdb
+*.shm
+*.saif
+*.vdb/
+*.jou
+*.str
+*.backup.*
+
+# Synthesis / STA binary & large netlist intermediates
+**/outputs*/
+**/logs/dc*.log
+**/logs/pt*.log
+**/logs/fm*.log
+*.svf
+*_netlist.v
+command.log
+filenames*.log
+default.svf
+formality*.log
+FM_WORK*/
+
+# Third-party & local caches
+verify/uvm_lib/
+verify/vcs/cov/
+pdk/
+
+# Archives & OS
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+.DS_Store
+Thumbs.db
+verify/spyglass/wdir/
+verify/spyglass/spyglass-*/
